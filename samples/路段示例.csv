@@ -1,0 +1,7 @@
+﻿id,from,to,name,status,directed
+RL01,GATE,PLAZA,园区配送站—中央广场,passable,False
+RL02,PLAZA,LAB,中央广场—科研楼,passable,False
+RL03,PLAZA,LAKE,中央广场—湖畔服务点,passable,False
+RL04,GATE,CHARGE,园区配送站—补能站,passable,False
+RL05,CHARGE,LAB,补能站—科研楼,passable,False
+RL06,LAB,LAKE,科研楼—湖畔服务点,passable,False

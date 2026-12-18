@@ -1,0 +1,471 @@
+{
+  "road_network": {
+    "schema_version": "1.0",
+    "data_status": "SIMULATED_NOT_REAL_ROAD_DATA",
+    "nodes": [
+      {
+        "id": "DEPOT",
+        "name": "模拟配送中心",
+        "type": "depot"
+      },
+      {
+        "id": "HOTEL_A",
+        "name": "模拟酒店A",
+        "type": "customer"
+      },
+      {
+        "id": "HOTEL_B",
+        "name": "模拟酒店B",
+        "type": "customer"
+      },
+      {
+        "id": "RESTAURANT",
+        "name": "模拟餐饮点",
+        "type": "customer"
+      },
+      {
+        "id": "LAKE",
+        "name": "模拟湖区服务点",
+        "type": "customer"
+      },
+      {
+        "id": "VIEWPOINT",
+        "name": "模拟观景点",
+        "type": "customer"
+      },
+      {
+        "id": "HEMU",
+        "name": "模拟禾木服务点",
+        "type": "customer"
+      },
+      {
+        "id": "BAIHABA",
+        "name": "模拟白哈巴服务点",
+        "type": "customer"
+      },
+      {
+        "id": "SUPPLY",
+        "name": "模拟物资点",
+        "type": "customer"
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E01",
+        "from_node": "DEPOT",
+        "to_node": "HOTEL_A",
+        "distance_km": 4,
+        "travel_time_min": 9,
+        "risk": 0.05,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E02",
+        "from_node": "DEPOT",
+        "to_node": "SUPPLY",
+        "distance_km": 3,
+        "travel_time_min": 7,
+        "risk": 0.04,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E03",
+        "from_node": "DEPOT",
+        "to_node": "LAKE",
+        "distance_km": 8,
+        "travel_time_min": 16,
+        "risk": 0.08,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E04",
+        "from_node": "HOTEL_A",
+        "to_node": "HOTEL_B",
+        "distance_km": 3,
+        "travel_time_min": 7,
+        "risk": 0.06,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E05",
+        "from_node": "HOTEL_A",
+        "to_node": "RESTAURANT",
+        "distance_km": 4,
+        "travel_time_min": 9,
+        "risk": 0.05,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E06",
+        "from_node": "HOTEL_A",
+        "to_node": "LAKE",
+        "distance_km": 5,
+        "travel_time_min": 11,
+        "risk": 0.08,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E07",
+        "from_node": "HOTEL_B",
+        "to_node": "RESTAURANT",
+        "distance_km": 2,
+        "travel_time_min": 5,
+        "risk": 0.04,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E08",
+        "from_node": "HOTEL_B",
+        "to_node": "LAKE",
+        "distance_km": 5,
+        "travel_time_min": 11,
+        "risk": 0.09,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E09",
+        "from_node": "RESTAURANT",
+        "to_node": "LAKE",
+        "distance_km": 4,
+        "travel_time_min": 9,
+        "risk": 0.07,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E10",
+        "from_node": "LAKE",
+        "to_node": "VIEWPOINT",
+        "distance_km": 3,
+        "travel_time_min": 8,
+        "risk": 0.1,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E11",
+        "from_node": "VIEWPOINT",
+        "to_node": "HEMU",
+        "distance_km": 10,
+        "travel_time_min": 24,
+        "risk": 0.15,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E12",
+        "from_node": "LAKE",
+        "to_node": "HEMU",
+        "distance_km": 11,
+        "travel_time_min": 25,
+        "risk": 0.16,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E13",
+        "from_node": "HEMU",
+        "to_node": "BAIHABA",
+        "distance_km": 12,
+        "travel_time_min": 28,
+        "risk": 0.18,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E14",
+        "from_node": "SUPPLY",
+        "to_node": "HOTEL_B",
+        "distance_km": 5,
+        "travel_time_min": 11,
+        "risk": 0.07,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E15",
+        "from_node": "SUPPLY",
+        "to_node": "HEMU",
+        "distance_km": 13,
+        "travel_time_min": 30,
+        "risk": 0.2,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E16",
+        "from_node": "HOTEL_B",
+        "to_node": "HEMU",
+        "distance_km": 9,
+        "travel_time_min": 21,
+        "risk": 0.14,
+        "bidirectional": true
+      },
+      {
+        "edge_id": "E17",
+        "from_node": "RESTAURANT",
+        "to_node": "SUPPLY",
+        "distance_km": 4,
+        "travel_time_min": 9,
+        "risk": 0.06,
+        "bidirectional": true
+      }
+    ]
+  },
+  "conditions": {
+    "schema_version": "1.0",
+    "generated_at": "SIMULATED",
+    "data_status": "SIMULATED_NOT_REAL_CONDITIONS",
+    "edge_conditions": [
+      {
+        "edge_id": "E01",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.05,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E02",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.04,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E03",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.08,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E04",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.06,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E05",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.05,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E06",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.08,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E07",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.04,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E08",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.09,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E09",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.07,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E10",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.1,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E11",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.15,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E12",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.16,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E13",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.18,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E14",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.07,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E15",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.2,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E16",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.14,
+        "updated_at_min": 0
+      },
+      {
+        "edge_id": "E17",
+        "odd_status": "INSIDE",
+        "reason": "模拟正常条件",
+        "risk": 0.06,
+        "updated_at_min": 0
+      }
+    ]
+  },
+  "vehicle_profile": {
+    "schema_version": "1.0",
+    "vehicles": [
+      {
+        "vehicle_id": "V1",
+        "start_node": "DEPOT",
+        "capacity_kg": 450,
+        "available_time_min": 0,
+        "max_route_time_min": 240,
+        "status": "AVAILABLE"
+      },
+      {
+        "vehicle_id": "V2",
+        "start_node": "DEPOT",
+        "capacity_kg": 450,
+        "available_time_min": 0,
+        "max_route_time_min": 240,
+        "status": "AVAILABLE"
+      },
+      {
+        "vehicle_id": "V3",
+        "start_node": "DEPOT",
+        "capacity_kg": 450,
+        "available_time_min": 0,
+        "max_route_time_min": 240,
+        "status": "AVAILABLE"
+      }
+    ]
+  },
+  "vehicle_status": {
+    "schema_version": "1.0",
+    "vehicles": [
+      {
+        "vehicle_id": "V1",
+        "current_node": "DEPOT",
+        "status": "AVAILABLE",
+        "request": null,
+        "perception_events": []
+      },
+      {
+        "vehicle_id": "V2",
+        "current_node": "DEPOT",
+        "status": "AVAILABLE",
+        "request": null,
+        "perception_events": []
+      },
+      {
+        "vehicle_id": "V3",
+        "current_node": "DEPOT",
+        "status": "AVAILABLE",
+        "request": null,
+        "perception_events": []
+      }
+    ]
+  },
+  "orders": [
+    {
+      "order_id": "O001",
+      "pickup_node": "DEPOT",
+      "destination_node": "HOTEL_A",
+      "weight_kg": 110.0,
+      "ready_time_min": 0.0,
+      "due_time_min": 100.0,
+      "service_time_min": 5.0,
+      "priority": 2.0
+    },
+    {
+      "order_id": "O002",
+      "pickup_node": "DEPOT",
+      "destination_node": "HOTEL_B",
+      "weight_kg": 90.0,
+      "ready_time_min": 0.0,
+      "due_time_min": 130.0,
+      "service_time_min": 5.0,
+      "priority": 1.0
+    },
+    {
+      "order_id": "O003",
+      "pickup_node": "DEPOT",
+      "destination_node": "LAKE",
+      "weight_kg": 120.0,
+      "ready_time_min": 10.0,
+      "due_time_min": 150.0,
+      "service_time_min": 6.0,
+      "priority": 2.0
+    },
+    {
+      "order_id": "O004",
+      "pickup_node": "DEPOT",
+      "destination_node": "RESTAURANT",
+      "weight_kg": 80.0,
+      "ready_time_min": 0.0,
+      "due_time_min": 120.0,
+      "service_time_min": 5.0,
+      "priority": 1.0
+    },
+    {
+      "order_id": "O005",
+      "pickup_node": "DEPOT",
+      "destination_node": "HEMU",
+      "weight_kg": 130.0,
+      "ready_time_min": 0.0,
+      "due_time_min": 220.0,
+      "service_time_min": 8.0,
+      "priority": 3.0
+    },
+    {
+      "order_id": "O006",
+      "pickup_node": "DEPOT",
+      "destination_node": "SUPPLY",
+      "weight_kg": 70.0,
+      "ready_time_min": 0.0,
+      "due_time_min": 100.0,
+      "service_time_min": 4.0,
+      "priority": 1.0
+    },
+    {
+      "order_id": "O007",
+      "pickup_node": "DEPOT",
+      "destination_node": "BAIHABA",
+      "weight_kg": 100.0,
+      "ready_time_min": 0.0,
+      "due_time_min": 240.0,
+      "service_time_min": 8.0,
+      "priority": 2.0
+    },
+    {
+      "order_id": "O008",
+      "pickup_node": "DEPOT",
+      "destination_node": "VIEWPOINT",
+      "weight_kg": 60.0,
+      "ready_time_min": 15.0,
+      "due_time_min": 170.0,
+      "service_time_min": 5.0,
+      "priority": 1.0
+    }
+  ]
+}

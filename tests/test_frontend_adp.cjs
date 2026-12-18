@@ -1,0 +1,25 @@
+const fs=require('fs'),path=require('path');
+let source=fs.readFileSync(path.join(__dirname,'test_frontend_forecast.cjs'),'utf8');
+source=source.replace("'forecast-ui.js']","'forecast-ui.js','adp-ui.js']");
+source=source.replace('contains(){return false;}', 'querySelector(){return null;},querySelectorAll(){return [];},contains(){return false;}');
+const assertions=`
+ delete ctx.document.createElement;
+ assert(run('!!vxRoot().comparison.adp_plan'));
+ assert(result.comparison.adp);
+ assert(result.adp_model.training_samples>0);
+ assert(result.adp_events.length>0);
+ assert(html().includes('ADP 后续成本'));
+ const beforeAdp=run('ST.minute');
+ await run('handle("vx-mode:adp")');
+ assert.equal(run('stPlan().strategy'),'adp');
+ assert.equal(run('ST.minute'),beforeAdp);
+ run('ST.minute=stPlan().dynamic_events.find(e=>e.decision).at_min;stDraw()');
+ assert(el('#vx-decision').innerHTML.includes('ADP估计的后续成本变化'));
+ await run('handle("vx-results")');
+ assert(el('#modal-content').innerHTML.includes('ADP 与相同目标对照'));
+ await run('handle("vx-mode:dynamic")');
+ assert.equal(run('stPlan().strategy'),'dynamic');
+ console.log('ADP mode, synchronized playback, decision explanation and result comparison passed.');
+`;
+source=source.replace(" console.log('Forecast frontend:",assertions+" console.log('Forecast frontend:");
+new Function('require','__dirname','process',source)(require,__dirname,process);

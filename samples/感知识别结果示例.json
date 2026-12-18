@@ -1,0 +1,13 @@
+{
+  "kind": "detections",
+  "records": [
+    {
+      "id": "DET-SAMPLE-01",
+      "image_id": "IMG-DEMO-01",
+      "category": "落石",
+      "confidence": 0.94,
+      "bbox": [476, 260, 160, 118],
+      "source": "模拟识别结果 / 非模型推理"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+data-*/
+.test-work/
+.venv/
+.env
+*.log
+*.exe
+*.mp4
+*.zip
+*.osm
+integration/*.dll
+integration/*.marshal
+integration/static/
+merged/

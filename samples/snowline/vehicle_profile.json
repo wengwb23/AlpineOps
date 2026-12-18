@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "vehicles": [
+    {
+      "vehicle_id": "V1",
+      "start_node": "DEPOT",
+      "capacity_kg": 450,
+      "available_time_min": 0,
+      "max_route_time_min": 240,
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicle_id": "V2",
+      "start_node": "DEPOT",
+      "capacity_kg": 450,
+      "available_time_min": 0,
+      "max_route_time_min": 240,
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicle_id": "V3",
+      "start_node": "DEPOT",
+      "capacity_kg": 450,
+      "available_time_min": 0,
+      "max_route_time_min": 240,
+      "status": "AVAILABLE"
+    }
+  ]
+}

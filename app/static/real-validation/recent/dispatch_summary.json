@@ -1,0 +1,56 @@
+{
+  "1_response": {
+    "cases": 15,
+    "orders": 571,
+    "assigned": 460,
+    "pending": 111,
+    "delivery_min": 180.042,
+    "response_min": 161.518,
+    "compute_ms": 107.68871333663508
+  },
+  "1_old": {
+    "cases": 15,
+    "orders": 571,
+    "assigned": 460,
+    "pending": 111,
+    "delivery_min": 178.83533333333332,
+    "response_min": 160.27133333333333,
+    "compute_ms": 13190.672826667045
+  },
+  "1_recent": {
+    "cases": 15,
+    "orders": 571,
+    "assigned": 460,
+    "pending": 111,
+    "delivery_min": 178.80666666666667,
+    "response_min": 160.23866666666666,
+    "compute_ms": 12184.942160002538
+  },
+  "2_response": {
+    "cases": 15,
+    "orders": 571,
+    "assigned": 535,
+    "pending": 36,
+    "delivery_min": 123.82000000000001,
+    "response_min": 104.09333333333333,
+    "compute_ms": 94.04348000146759
+  },
+  "2_old": {
+    "cases": 15,
+    "orders": 571,
+    "assigned": 536,
+    "pending": 35,
+    "delivery_min": 123.144,
+    "response_min": 103.572,
+    "compute_ms": 11893.864686665862
+  },
+  "2_recent": {
+    "cases": 15,
+    "orders": 571,
+    "assigned": 536,
+    "pending": 35,
+    "delivery_min": 123.23666666666666,
+    "response_min": 103.658,
+    "compute_ms": 9425.08473333437
+  }
+}

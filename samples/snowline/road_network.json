@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "data_status": "SIMULATED_NOT_REAL_ROAD_DATA",
+  "nodes": [
+    {
+      "id": "DEPOT",
+      "name": "模拟配送中心",
+      "type": "depot"
+    },
+    {
+      "id": "HOTEL_A",
+      "name": "模拟酒店A",
+      "type": "customer"
+    },
+    {
+      "id": "HOTEL_B",
+      "name": "模拟酒店B",
+      "type": "customer"
+    },
+    {
+      "id": "RESTAURANT",
+      "name": "模拟餐饮点",
+      "type": "customer"
+    },
+    {
+      "id": "LAKE",
+      "name": "模拟湖区服务点",
+      "type": "customer"
+    },
+    {
+      "id": "VIEWPOINT",
+      "name": "模拟观景点",
+      "type": "customer"
+    },
+    {
+      "id": "HEMU",
+      "name": "模拟禾木服务点",
+      "type": "customer"
+    },
+    {
+      "id": "BAIHABA",
+      "name": "模拟白哈巴服务点",
+      "type": "customer"
+    },
+    {
+      "id": "SUPPLY",
+      "name": "模拟物资点",
+      "type": "customer"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "E01",
+      "from_node": "DEPOT",
+      "to_node": "HOTEL_A",
+      "distance_km": 4,
+      "travel_time_min": 9,
+      "risk": 0.05,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E02",
+      "from_node": "DEPOT",
+      "to_node": "SUPPLY",
+      "distance_km": 3,
+      "travel_time_min": 7,
+      "risk": 0.04,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E03",
+      "from_node": "DEPOT",
+      "to_node": "LAKE",
+      "distance_km": 8,
+      "travel_time_min": 16,
+      "risk": 0.08,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E04",
+      "from_node": "HOTEL_A",
+      "to_node": "HOTEL_B",
+      "distance_km": 3,
+      "travel_time_min": 7,
+      "risk": 0.06,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E05",
+      "from_node": "HOTEL_A",
+      "to_node": "RESTAURANT",
+      "distance_km": 4,
+      "travel_time_min": 9,
+      "risk": 0.05,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E06",
+      "from_node": "HOTEL_A",
+      "to_node": "LAKE",
+      "distance_km": 5,
+      "travel_time_min": 11,
+      "risk": 0.08,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E07",
+      "from_node": "HOTEL_B",
+      "to_node": "RESTAURANT",
+      "distance_km": 2,
+      "travel_time_min": 5,
+      "risk": 0.04,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E08",
+      "from_node": "HOTEL_B",
+      "to_node": "LAKE",
+      "distance_km": 5,
+      "travel_time_min": 11,
+      "risk": 0.09,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E09",
+      "from_node": "RESTAURANT",
+      "to_node": "LAKE",
+      "distance_km": 4,
+      "travel_time_min": 9,
+      "risk": 0.07,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E10",
+      "from_node": "LAKE",
+      "to_node": "VIEWPOINT",
+      "distance_km": 3,
+      "travel_time_min": 8,
+      "risk": 0.1,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E11",
+      "from_node": "VIEWPOINT",
+      "to_node": "HEMU",
+      "distance_km": 10,
+      "travel_time_min": 24,
+      "risk": 0.15,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E12",
+      "from_node": "LAKE",
+      "to_node": "HEMU",
+      "distance_km": 11,
+      "travel_time_min": 25,
+      "risk": 0.16,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E13",
+      "from_node": "HEMU",
+      "to_node": "BAIHABA",
+      "distance_km": 12,
+      "travel_time_min": 28,
+      "risk": 0.18,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E14",
+      "from_node": "SUPPLY",
+      "to_node": "HOTEL_B",
+      "distance_km": 5,
+      "travel_time_min": 11,
+      "risk": 0.07,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E15",
+      "from_node": "SUPPLY",
+      "to_node": "HEMU",
+      "distance_km": 13,
+      "travel_time_min": 30,
+      "risk": 0.2,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E16",
+      "from_node": "HOTEL_B",
+      "to_node": "HEMU",
+      "distance_km": 9,
+      "travel_time_min": 21,
+      "risk": 0.14,
+      "bidirectional": true
+    },
+    {
+      "edge_id": "E17",
+      "from_node": "RESTAURANT",
+      "to_node": "SUPPLY",
+      "distance_km": 4,
+      "travel_time_min": 9,
+      "risk": 0.06,
+      "bidirectional": true
+    }
+  ]
+}

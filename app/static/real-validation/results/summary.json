@@ -1,0 +1,72 @@
+{
+  "static": {
+    "cases": 202,
+    "orders": 1380,
+    "dates": 26,
+    "feasible_cases": 202,
+    "nearest_neighbor_km": 845.3489316982682,
+    "greedy_insertion_km": 818.7459999999999,
+    "platform_km": 812.6369999999998,
+    "improvement_vs_nearest_pct": 3.8696366046801045,
+    "improvement_vs_greedy_pct": 0.7461410498494137,
+    "day_cluster_bootstrap_95": [
+      2.783738818188305,
+      5.146382540458323
+    ],
+    "mean_compute_ms": 16.68389009903039,
+    "p95_compute_ms": 31.748200000038196
+  },
+  "dynamic": {
+    "cases": 152,
+    "orders": 3084,
+    "policies": {
+      "fixed": {
+        "delivered": 2962,
+        "pending": 122,
+        "total_distance_km": 12036.632999999994,
+        "mean_case_delivery_min": 157.19440789473686,
+        "mean_case_response_min": 162.7436842105263,
+        "orders": 3084
+      },
+      "reactive": {
+        "delivered": 2965,
+        "pending": 119,
+        "total_distance_km": 11908.561999999994,
+        "mean_case_delivery_min": 147.70684210526315,
+        "mean_case_response_min": 133.64802631578948,
+        "orders": 3084
+      },
+      "without_forecast": {
+        "delivered": 2965,
+        "pending": 119,
+        "total_distance_km": 11908.561999999994,
+        "mean_case_delivery_min": 134.6453947368421,
+        "mean_case_response_min": 120.81565789473684,
+        "orders": 3084
+      },
+      "predictive": {
+        "delivered": 2965,
+        "pending": 119,
+        "total_distance_km": 11908.819999999994,
+        "mean_case_delivery_min": 134.66085526315788,
+        "mean_case_response_min": 120.85526315789474,
+        "orders": 3084
+      }
+    },
+    "delivery_reduction_pct": 6.035561898504005,
+    "response_reduction_pct": 17.878210165808028,
+    "delivery_day_bootstrap_95": [
+      5.215269179900585,
+      6.813520128844366
+    ],
+    "response_day_bootstrap_95": [
+      15.824849922676078,
+      19.929081846864978
+    ]
+  },
+  "algorithm_hashes": {
+    "snowline.py": "82ceb3baa9550ddf550c48aec63df68c6c8122afab65bd5e38171606ca33b606",
+    "dynamic_dispatch.py": "476d1f48c0f7d90575926081513e4933c32175f24f093ca99ff38ae17149cab9",
+    "demand_forecast.py": "25b0ebe34d500c1de724951b283af84b02aef161336dbec3bc37b501f1d903be"
+  }
+}

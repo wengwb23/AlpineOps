@@ -1,0 +1,1189 @@
+{
+  "name": "喀纳斯湖畔 · OSM 实际地图",
+  "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=87.0,48.68,87.12,48.85",
+  "copyright_url": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL 1.0",
+  "retrieved_date": "2026-10-27",
+  "osm_timestamp": null,
+  "bounds": {
+    "west": 87.0,
+    "south": 48.68,
+    "east": 87.12,
+    "north": 48.735
+  },
+  "node_count": 120,
+  "road_count": 150,
+  "length_km": 26.31,
+  "warnings": [
+    "线条交叉不会自动建立连接；交叉口需拆分道路并共用节点"
+  ],
+  "source_sha256": "5accdbbf473b998c51b875006e87fe3f5001ca04cf490340e6e031870658df12",
+  "road_sources": [
+    {
+      "road_id": "OSM-W30622726-1",
+      "osm_way_id": "30622726",
+      "tags": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "name": "喀纳斯老桥",
+        "name:en": "Old Kanas Bridge",
+        "name:zh-Latn-pinyin": "Kā nà sī lǎo qiáo",
+        "ref": "G219",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W36908235-1",
+      "osm_way_id": "36908235",
+      "tags": {
+        "highway": "primary",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W36908235-2",
+      "osm_way_id": "36908235",
+      "tags": {
+        "highway": "primary",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W36908235-3",
+      "osm_way_id": "36908235",
+      "tags": {
+        "highway": "primary",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W80138481-1",
+      "osm_way_id": "80138481",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80138481-2",
+      "osm_way_id": "80138481",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80138481-3",
+      "osm_way_id": "80138481",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80138481-4",
+      "osm_way_id": "80138481",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80138481-5",
+      "osm_way_id": "80138481",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80138481-6",
+      "osm_way_id": "80138481",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80138486-1",
+      "osm_way_id": "80138486",
+      "tags": {
+        "highway": "primary",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W80139158-1",
+      "osm_way_id": "80139158",
+      "tags": {
+        "highway": "trunk",
+        "name": "喀东线",
+        "ref": "G219",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139158-2",
+      "osm_way_id": "80139158",
+      "tags": {
+        "highway": "trunk",
+        "name": "喀东线",
+        "ref": "G219",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139158-3",
+      "osm_way_id": "80139158",
+      "tags": {
+        "highway": "trunk",
+        "name": "喀东线",
+        "ref": "G219",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139175-1",
+      "osm_way_id": "80139175",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139180-1",
+      "osm_way_id": "80139180",
+      "tags": {
+        "highway": "tertiary",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139180-2",
+      "osm_way_id": "80139180",
+      "tags": {
+        "highway": "tertiary",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139180-3",
+      "osm_way_id": "80139180",
+      "tags": {
+        "highway": "tertiary",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139180-4",
+      "osm_way_id": "80139180",
+      "tags": {
+        "highway": "tertiary",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139180-5",
+      "osm_way_id": "80139180",
+      "tags": {
+        "highway": "tertiary",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139180-6",
+      "osm_way_id": "80139180",
+      "tags": {
+        "highway": "tertiary",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139180-7",
+      "osm_way_id": "80139180",
+      "tags": {
+        "highway": "tertiary",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139767-1",
+      "osm_way_id": "80139767",
+      "tags": {
+        "highway": "trunk",
+        "name": "喀东线",
+        "ref": "G219",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139767-2",
+      "osm_way_id": "80139767",
+      "tags": {
+        "highway": "trunk",
+        "name": "喀东线",
+        "ref": "G219",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139767-3",
+      "osm_way_id": "80139767",
+      "tags": {
+        "highway": "trunk",
+        "name": "喀东线",
+        "ref": "G219",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139767-4",
+      "osm_way_id": "80139767",
+      "tags": {
+        "highway": "trunk",
+        "name": "喀东线",
+        "ref": "G219",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W80139767-5",
+      "osm_way_id": "80139767",
+      "tags": {
+        "highway": "trunk",
+        "name": "喀东线",
+        "ref": "G219",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W252597990-1",
+      "osm_way_id": "252597990",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252597990-2",
+      "osm_way_id": "252597990",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598138-1",
+      "osm_way_id": "252598138",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598138-2",
+      "osm_way_id": "252598138",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598138-3",
+      "osm_way_id": "252598138",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598138-4",
+      "osm_way_id": "252598138",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598138-5",
+      "osm_way_id": "252598138",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598138-6",
+      "osm_way_id": "252598138",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598138-7",
+      "osm_way_id": "252598138",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598140-1",
+      "osm_way_id": "252598140",
+      "tags": {
+        "highway": "service",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598140-2",
+      "osm_way_id": "252598140",
+      "tags": {
+        "highway": "service",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598147-1",
+      "osm_way_id": "252598147",
+      "tags": {
+        "highway": "service",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W252598147-2",
+      "osm_way_id": "252598147",
+      "tags": {
+        "highway": "service",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W329586881-1",
+      "osm_way_id": "329586881",
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "road_id": "OSM-W329586881-2",
+      "osm_way_id": "329586881",
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "road_id": "OSM-W329586881-3",
+      "osm_way_id": "329586881",
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "road_id": "OSM-W329586881-4",
+      "osm_way_id": "329586881",
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "road_id": "OSM-W329586881-5",
+      "osm_way_id": "329586881",
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "road_id": "OSM-W377823008-1",
+      "osm_way_id": "377823008",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823008-2",
+      "osm_way_id": "377823008",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823008-3",
+      "osm_way_id": "377823008",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823008-4",
+      "osm_way_id": "377823008",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823008-5",
+      "osm_way_id": "377823008",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823008-6",
+      "osm_way_id": "377823008",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823008-7",
+      "osm_way_id": "377823008",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823008-8",
+      "osm_way_id": "377823008",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823008-9",
+      "osm_way_id": "377823008",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823009-1",
+      "osm_way_id": "377823009",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823009-2",
+      "osm_way_id": "377823009",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823009-3",
+      "osm_way_id": "377823009",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823009-4",
+      "osm_way_id": "377823009",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823010-1",
+      "osm_way_id": "377823010",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823010-2",
+      "osm_way_id": "377823010",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823010-3",
+      "osm_way_id": "377823010",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823010-4",
+      "osm_way_id": "377823010",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823011-1",
+      "osm_way_id": "377823011",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823011-2",
+      "osm_way_id": "377823011",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823011-3",
+      "osm_way_id": "377823011",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823011-4",
+      "osm_way_id": "377823011",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823012-1",
+      "osm_way_id": "377823012",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823012-2",
+      "osm_way_id": "377823012",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823012-3",
+      "osm_way_id": "377823012",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823013-1",
+      "osm_way_id": "377823013",
+      "tags": {
+        "highway": "living_street"
+      }
+    },
+    {
+      "road_id": "OSM-W377823014-1",
+      "osm_way_id": "377823014",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823014-2",
+      "osm_way_id": "377823014",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823014-3",
+      "osm_way_id": "377823014",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823015-1",
+      "osm_way_id": "377823015",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823015-2",
+      "osm_way_id": "377823015",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823015-3",
+      "osm_way_id": "377823015",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823015-4",
+      "osm_way_id": "377823015",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823015-5",
+      "osm_way_id": "377823015",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823015-6",
+      "osm_way_id": "377823015",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823016-1",
+      "osm_way_id": "377823016",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823017-1",
+      "osm_way_id": "377823017",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377823310-1",
+      "osm_way_id": "377823310",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W377823310-2",
+      "osm_way_id": "377823310",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W377823310-3",
+      "osm_way_id": "377823310",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W377823310-4",
+      "osm_way_id": "377823310",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W377823310-5",
+      "osm_way_id": "377823310",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W377823310-6",
+      "osm_way_id": "377823310",
+      "tags": {
+        "highway": "tertiary",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W377823311-1",
+      "osm_way_id": "377823311",
+      "tags": {
+        "bridge": "yes",
+        "highway": "tertiary",
+        "name": "喀纳斯新桥",
+        "name:en": "New Kanas Bridge",
+        "name:zh-Latn-pinyin": "Kā nà sī xīn qiáo",
+        "source": "bing"
+      }
+    },
+    {
+      "road_id": "OSM-W377823727-1",
+      "osm_way_id": "377823727",
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "road_id": "OSM-W377823727-2",
+      "osm_way_id": "377823727",
+      "tags": {
+        "highway": "residential"
+      }
+    },
+    {
+      "road_id": "OSM-W377823728-1",
+      "osm_way_id": "377823728",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377825851-1",
+      "osm_way_id": "377825851",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W377825851-2",
+      "osm_way_id": "377825851",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W377825851-3",
+      "osm_way_id": "377825851",
+      "tags": {
+        "highway": "unclassified",
+        "source": "GPS"
+      }
+    },
+    {
+      "road_id": "OSM-W377825853-1",
+      "osm_way_id": "377825853",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377825853-2",
+      "osm_way_id": "377825853",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377825854-1",
+      "osm_way_id": "377825854",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377825854-2",
+      "osm_way_id": "377825854",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377828354-1",
+      "osm_way_id": "377828354",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W377829523-1",
+      "osm_way_id": "377829523",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377829524-1",
+      "osm_way_id": "377829524",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377829524-2",
+      "osm_way_id": "377829524",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377829525-1",
+      "osm_way_id": "377829525",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377829525-2",
+      "osm_way_id": "377829525",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377829528-1",
+      "osm_way_id": "377829528",
+      "tags": {
+        "amenity": "parking",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "road_id": "OSM-W377829528-2",
+      "osm_way_id": "377829528",
+      "tags": {
+        "amenity": "parking",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "road_id": "OSM-W377829529-1",
+      "osm_way_id": "377829529",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377829529-2",
+      "osm_way_id": "377829529",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377829529-3",
+      "osm_way_id": "377829529",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377829530-1",
+      "osm_way_id": "377829530",
+      "tags": {
+        "highway": "unclassified"
+      }
+    },
+    {
+      "road_id": "OSM-W377829772-1",
+      "osm_way_id": "377829772",
+      "tags": {
+        "amenity": "parking",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "road_id": "OSM-W377829772-2",
+      "osm_way_id": "377829772",
+      "tags": {
+        "amenity": "parking",
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "road_id": "OSM-W589252044-1",
+      "osm_way_id": "589252044",
+      "tags": {
+        "highway": "tertiary"
+      }
+    },
+    {
+      "road_id": "OSM-W589252044-2",
+      "osm_way_id": "589252044",
+      "tags": {
+        "highway": "tertiary"
+      }
+    },
+    {
+      "road_id": "OSM-W589252044-3",
+      "osm_way_id": "589252044",
+      "tags": {
+        "highway": "tertiary"
+      }
+    },
+    {
+      "road_id": "OSM-W589252044-4",
+      "osm_way_id": "589252044",
+      "tags": {
+        "highway": "tertiary"
+      }
+    },
+    {
+      "road_id": "OSM-W1044303759-1",
+      "osm_way_id": "1044303759",
+      "tags": {
+        "highway": "track"
+      }
+    },
+    {
+      "road_id": "OSM-W1044303759-2",
+      "osm_way_id": "1044303759",
+      "tags": {
+        "highway": "track"
+      }
+    },
+    {
+      "road_id": "OSM-W1044304711-1",
+      "osm_way_id": "1044304711",
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      }
+    },
+    {
+      "road_id": "OSM-W1044304714-1",
+      "osm_way_id": "1044304714",
+      "tags": {
+        "highway": "track"
+      }
+    },
+    {
+      "road_id": "OSM-W1409130191-1",
+      "osm_way_id": "1409130191",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1409130192-1",
+      "osm_way_id": "1409130192",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1409130193-1",
+      "osm_way_id": "1409130193",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1409130195-1",
+      "osm_way_id": "1409130195",
+      "tags": {
+        "highway": "primary",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W1409130195-2",
+      "osm_way_id": "1409130195",
+      "tags": {
+        "highway": "primary",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W1409130195-3",
+      "osm_way_id": "1409130195",
+      "tags": {
+        "highway": "primary",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W1409130196-1",
+      "osm_way_id": "1409130196",
+      "tags": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W1409132892-1",
+      "osm_way_id": "1409132892",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1409132894-1",
+      "osm_way_id": "1409132894",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1409132897-1",
+      "osm_way_id": "1409132897",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1409132900-1",
+      "osm_way_id": "1409132900",
+      "tags": {
+        "highway": "primary",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W1409132901-1",
+      "osm_way_id": "1409132901",
+      "tags": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "铁喀段",
+        "ref": "S232",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925833-1",
+      "osm_way_id": "1546925833",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925834-1",
+      "osm_way_id": "1546925834",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925834-2",
+      "osm_way_id": "1546925834",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925835-1",
+      "osm_way_id": "1546925835",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925848-1",
+      "osm_way_id": "1546925848",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925848-2",
+      "osm_way_id": "1546925848",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925849-1",
+      "osm_way_id": "1546925849",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925851-1",
+      "osm_way_id": "1546925851",
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925853-1",
+      "osm_way_id": "1546925853",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925859-1",
+      "osm_way_id": "1546925859",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925860-1",
+      "osm_way_id": "1546925860",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925861-1",
+      "osm_way_id": "1546925861",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925873-1",
+      "osm_way_id": "1546925873",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925874-1",
+      "osm_way_id": "1546925874",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925875-1",
+      "osm_way_id": "1546925875",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925877-1",
+      "osm_way_id": "1546925877",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925879-1",
+      "osm_way_id": "1546925879",
+      "tags": {
+        "highway": "service"
+      }
+    },
+    {
+      "road_id": "OSM-W1546925880-1",
+      "osm_way_id": "1546925880",
+      "tags": {
+        "highway": "service"
+      }
+    }
+  ]
+}

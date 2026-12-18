@@ -1,0 +1,433 @@
+{
+  "source_rows": 4514661,
+  "cities": {
+    "jl": {
+      "cases": 53,
+      "orders": 440,
+      "feasible": 53,
+      "nearest_feasible": 53,
+      "paired_feasible": 53,
+      "paired_orders": 440,
+      "nearest_km": 241.15045865977896,
+      "platform_km": 227.43418743544012,
+      "reduction_pct": 5.6878478691554495,
+      "ci95": [
+        3.6024897511153564,
+        7.805634317875243
+      ],
+      "mean_ms": 45.45425660254759,
+      "unassigned": 0,
+      "wins": 37,
+      "ties": 14,
+      "losses": 2
+    },
+    "yt": {
+      "cases": 75,
+      "orders": 753,
+      "feasible": 75,
+      "nearest_feasible": 75,
+      "paired_feasible": 75,
+      "paired_orders": 753,
+      "nearest_km": 559.1902081666086,
+      "platform_km": 545.0169100126823,
+      "reduction_pct": 2.534611290922939,
+      "ci95": [
+        1.2941890167745718,
+        3.8521912107064793
+      ],
+      "mean_ms": 53.81056799960788,
+      "unassigned": 0,
+      "wins": 44,
+      "ties": 19,
+      "losses": 12
+    },
+    "cq": {
+      "cases": 100,
+      "orders": 1437,
+      "feasible": 97,
+      "nearest_feasible": 97,
+      "paired_feasible": 97,
+      "paired_orders": 1376,
+      "nearest_km": 732.520884499434,
+      "platform_km": 692.3619615024253,
+      "reduction_pct": 5.482290518508726,
+      "ci95": [
+        3.112634414579274,
+        7.677446461913973
+      ],
+      "mean_ms": 70.81412499959697,
+      "unassigned": 61,
+      "wins": 64,
+      "ties": 20,
+      "losses": 13
+    },
+    "hz": {
+      "cases": 75,
+      "orders": 745,
+      "feasible": 75,
+      "nearest_feasible": 75,
+      "paired_feasible": 75,
+      "paired_orders": 745,
+      "nearest_km": 381.512841003395,
+      "platform_km": 376.12134518679625,
+      "reduction_pct": 1.4131885580623949,
+      "ci95": [
+        0.1920092779532201,
+        2.691919916056418
+      ],
+      "mean_ms": 55.53222000036234,
+      "unassigned": 0,
+      "wins": 41,
+      "ties": 23,
+      "losses": 11
+    },
+    "sh": {
+      "cases": 79,
+      "orders": 853,
+      "feasible": 79,
+      "nearest_feasible": 79,
+      "paired_feasible": 79,
+      "paired_orders": 853,
+      "nearest_km": 262.4518870927648,
+      "platform_km": 257.608291942478,
+      "reduction_pct": 1.8455173647026757,
+      "ci95": [
+        1.0177929979911737,
+        2.6652356174229896
+      ],
+      "mean_ms": 64.7686177212966,
+      "unassigned": 0,
+      "wins": 52,
+      "ties": 19,
+      "losses": 8
+    }
+  },
+  "overall": {
+    "cases": 382,
+    "orders": 4228,
+    "feasible": 379,
+    "nearest_feasible": 379,
+    "paired_feasible": 379,
+    "paired_orders": 4167,
+    "nearest_km": 2176.82627942198,
+    "platform_km": 2098.542696079823,
+    "reduction_pct": 3.5962255730826453,
+    "ci95": [
+      2.6234043853290534,
+      4.602912621760479
+    ],
+    "mean_ms": 59.706591622709205,
+    "unassigned": 61,
+    "wins": 238,
+    "ties": 95,
+    "losses": 46
+  },
+  "sizes": {
+    "5–8": {
+      "cases": 125,
+      "orders": 720,
+      "feasible": 125,
+      "nearest_feasible": 125,
+      "paired_feasible": 125,
+      "paired_orders": 720,
+      "nearest_km": 590.0511678695557,
+      "platform_km": 581.160226697801,
+      "reduction_pct": 1.5068085033805412,
+      "ci95": [
+        0.9644772104852262,
+        2.154444682187917
+      ],
+      "mean_ms": 24.4540695999749,
+      "unassigned": 0,
+      "wins": 53,
+      "ties": 66,
+      "losses": 6
+    },
+    "9–12": {
+      "cases": 125,
+      "orders": 1248,
+      "feasible": 124,
+      "nearest_feasible": 124,
+      "paired_feasible": 124,
+      "paired_orders": 1239,
+      "nearest_km": 629.688917754296,
+      "platform_km": 609.3855110521491,
+      "reduction_pct": 3.224355094981868,
+      "ci95": [
+        1.9979917377536571,
+        4.487939409152464
+      ],
+      "mean_ms": 51.59423199959565,
+      "unassigned": 9,
+      "wins": 81,
+      "ties": 21,
+      "losses": 22
+    },
+    "13–20": {
+      "cases": 103,
+      "orders": 1489,
+      "feasible": 103,
+      "nearest_feasible": 103,
+      "paired_feasible": 103,
+      "paired_orders": 1489,
+      "nearest_km": 572.7552269769279,
+      "platform_km": 552.5472882197897,
+      "reduction_pct": 3.528198051338294,
+      "ci95": [
+        1.81294955349236,
+        5.329077155678219
+      ],
+      "mean_ms": 78.16623398020877,
+      "unassigned": 0,
+      "wins": 81,
+      "ties": 8,
+      "losses": 14
+    },
+    "21–40": {
+      "cases": 29,
+      "orders": 771,
+      "feasible": 27,
+      "nearest_feasible": 27,
+      "paired_feasible": 27,
+      "paired_orders": 719,
+      "nearest_km": 384.3309668212023,
+      "platform_km": 355.4496701100829,
+      "reduction_pct": 7.51469415800563,
+      "ci95": [
+        4.2419682724228025,
+        10.245447184850853
+      ],
+      "mean_ms": 181.06062758507224,
+      "unassigned": 52,
+      "wins": 23,
+      "ties": 0,
+      "losses": 4
+    }
+  },
+  "dynamic_cases": 30,
+  "dynamic_orders": 611,
+  "dynamic": {
+    "fixed": {
+      "orders": 611,
+      "assigned": 526,
+      "pending": 85,
+      "distance_km": 2468.719,
+      "delivery_min": 126.348,
+      "response_min": 125.638
+    },
+    "reactive": {
+      "orders": 611,
+      "assigned": 528,
+      "pending": 83,
+      "distance_km": 2460.6249999999995,
+      "delivery_min": 125.235,
+      "response_min": 108.037
+    },
+    "without_forecast": {
+      "orders": 611,
+      "assigned": 528,
+      "pending": 83,
+      "distance_km": 2460.6249999999995,
+      "delivery_min": 119.00433333333334,
+      "response_min": 107.749
+    },
+    "predictive": {
+      "orders": 611,
+      "assigned": 528,
+      "pending": 83,
+      "distance_km": 2461.6559999999995,
+      "delivery_min": 119.03666666666666,
+      "response_min": 107.75533333333334
+    }
+  },
+  "dynamic_cities": {
+    "jl": {
+      "fixed": {
+        "orders": 114,
+        "assigned": 103,
+        "pending": 11,
+        "distance_km": 332.98699999999997,
+        "delivery_min": 111.80333333333333,
+        "response_min": 131.46
+      },
+      "reactive": {
+        "orders": 114,
+        "assigned": 103,
+        "pending": 11,
+        "distance_km": 330.33,
+        "delivery_min": 111.96666666666667,
+        "response_min": 107.785
+      },
+      "without_forecast": {
+        "orders": 114,
+        "assigned": 103,
+        "pending": 11,
+        "distance_km": 330.33,
+        "delivery_min": 101.37,
+        "response_min": 113.69833333333334
+      },
+      "predictive": {
+        "orders": 114,
+        "assigned": 103,
+        "pending": 11,
+        "distance_km": 330.33,
+        "delivery_min": 101.37,
+        "response_min": 113.69833333333334
+      }
+    },
+    "yt": {
+      "fixed": {
+        "orders": 126,
+        "assigned": 66,
+        "pending": 60,
+        "distance_km": 667.7609999999999,
+        "delivery_min": 215.6,
+        "response_min": 220.42166666666668
+      },
+      "reactive": {
+        "orders": 126,
+        "assigned": 68,
+        "pending": 58,
+        "distance_km": 671.0229999999999,
+        "delivery_min": 216.85333333333332,
+        "response_min": 172.52666666666667
+      },
+      "without_forecast": {
+        "orders": 126,
+        "assigned": 68,
+        "pending": 58,
+        "distance_km": 671.0229999999999,
+        "delivery_min": 202.35833333333332,
+        "response_min": 169.825
+      },
+      "predictive": {
+        "orders": 126,
+        "assigned": 68,
+        "pending": 58,
+        "distance_km": 671.0229999999999,
+        "delivery_min": 202.365,
+        "response_min": 169.745
+      }
+    },
+    "cq": {
+      "fixed": {
+        "orders": 127,
+        "assigned": 127,
+        "pending": 0,
+        "distance_km": 658.827,
+        "delivery_min": 133.685,
+        "response_min": 122.84
+      },
+      "reactive": {
+        "orders": 127,
+        "assigned": 127,
+        "pending": 0,
+        "distance_km": 652.597,
+        "delivery_min": 130.22166666666666,
+        "response_min": 117.16166666666666
+      },
+      "without_forecast": {
+        "orders": 127,
+        "assigned": 127,
+        "pending": 0,
+        "distance_km": 652.597,
+        "delivery_min": 125.21,
+        "response_min": 111.90833333333333
+      },
+      "predictive": {
+        "orders": 127,
+        "assigned": 127,
+        "pending": 0,
+        "distance_km": 652.597,
+        "delivery_min": 125.21,
+        "response_min": 111.90833333333333
+      }
+    },
+    "hz": {
+      "fixed": {
+        "orders": 111,
+        "assigned": 97,
+        "pending": 14,
+        "distance_km": 504.03999999999996,
+        "delivery_min": 132.71833333333333,
+        "response_min": 123.03166666666667
+      },
+      "reactive": {
+        "orders": 111,
+        "assigned": 97,
+        "pending": 14,
+        "distance_km": 501.947,
+        "delivery_min": 129.62333333333333,
+        "response_min": 113.32666666666667
+      },
+      "without_forecast": {
+        "orders": 111,
+        "assigned": 97,
+        "pending": 14,
+        "distance_km": 501.947,
+        "delivery_min": 128.93666666666667,
+        "response_min": 114.21333333333334
+      },
+      "predictive": {
+        "orders": 111,
+        "assigned": 97,
+        "pending": 14,
+        "distance_km": 502.978,
+        "delivery_min": 129.09166666666667,
+        "response_min": 114.325
+      }
+    },
+    "sh": {
+      "fixed": {
+        "orders": 133,
+        "assigned": 133,
+        "pending": 0,
+        "distance_km": 305.104,
+        "delivery_min": 37.93333333333334,
+        "response_min": 30.436666666666667
+      },
+      "reactive": {
+        "orders": 133,
+        "assigned": 133,
+        "pending": 0,
+        "distance_km": 304.728,
+        "delivery_min": 37.51,
+        "response_min": 29.385
+      },
+      "without_forecast": {
+        "orders": 133,
+        "assigned": 133,
+        "pending": 0,
+        "distance_km": 304.728,
+        "delivery_min": 37.14666666666667,
+        "response_min": 29.1
+      },
+      "predictive": {
+        "orders": 133,
+        "assigned": 133,
+        "pending": 0,
+        "distance_km": 304.728,
+        "delivery_min": 37.14666666666667,
+        "response_min": 29.1
+      }
+    }
+  },
+  "seeds": {
+    "7": {
+      "cases": 71,
+      "mean_km": 5.156329540403223,
+      "feasible": 71
+    },
+    "17": {
+      "cases": 71,
+      "mean_km": 5.16544989549375,
+      "feasible": 71
+    },
+    "27": {
+      "cases": 71,
+      "mean_km": 5.165048468708449,
+      "feasible": 71
+    }
+  },
+  "audit_passed": true
+}

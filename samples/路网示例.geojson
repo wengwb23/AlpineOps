@@ -1,0 +1,225 @@
+{
+  "type": "FeatureCollection",
+  "name": "青岚园区 · 合成示例",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "GATE",
+        "name": "园区配送站",
+        "type": "depot"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.10167999999999,
+          30.2016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "PLAZA",
+        "name": "中央广场",
+        "type": "delivery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.10539999999999,
+          30.20342857142857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "LAB",
+        "name": "科研楼",
+        "type": "delivery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.10911999999999,
+          30.205942857142855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "LAKE",
+        "name": "湖畔服务点",
+        "type": "delivery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.10983999999999,
+          30.2016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CHARGE",
+        "name": "补能站",
+        "type": "charging"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.10275999999999,
+          30.206171428571427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RL01",
+        "from": "GATE",
+        "to": "PLAZA",
+        "name": "园区配送站—中央广场",
+        "status": "passable",
+        "directed": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.10167999999999,
+            30.2016
+          ],
+          [
+            120.10539999999999,
+            30.20342857142857
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RL02",
+        "from": "PLAZA",
+        "to": "LAB",
+        "name": "中央广场—科研楼",
+        "status": "passable",
+        "directed": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.10539999999999,
+            30.20342857142857
+          ],
+          [
+            120.10911999999999,
+            30.205942857142855
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RL03",
+        "from": "PLAZA",
+        "to": "LAKE",
+        "name": "中央广场—湖畔服务点",
+        "status": "passable",
+        "directed": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.10539999999999,
+            30.20342857142857
+          ],
+          [
+            120.10983999999999,
+            30.2016
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RL04",
+        "from": "GATE",
+        "to": "CHARGE",
+        "name": "园区配送站—补能站",
+        "status": "passable",
+        "directed": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.10167999999999,
+            30.2016
+          ],
+          [
+            120.10275999999999,
+            30.206171428571427
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RL05",
+        "from": "CHARGE",
+        "to": "LAB",
+        "name": "补能站—科研楼",
+        "status": "passable",
+        "directed": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.10275999999999,
+            30.206171428571427
+          ],
+          [
+            120.10911999999999,
+            30.205942857142855
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "RL06",
+        "from": "LAB",
+        "to": "LAKE",
+        "name": "科研楼—湖畔服务点",
+        "status": "passable",
+        "directed": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.10911999999999,
+            30.205942857142855
+          ],
+          [
+            120.10983999999999,
+            30.2016
+          ]
+        ]
+      }
+    }
+  ]
+}

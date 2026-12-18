@@ -1,0 +1,29 @@
+{
+  "response": {
+    "cases": 30,
+    "orders": 611,
+    "assigned": 528,
+    "pending": 83,
+    "delivery_min": 119.00433333333334,
+    "response_min": 107.749,
+    "mean_compute_ms": 54.500226666762806
+  },
+  "predictive": {
+    "cases": 30,
+    "orders": 611,
+    "assigned": 528,
+    "pending": 83,
+    "delivery_min": 119.03666666666666,
+    "response_min": 107.75533333333334,
+    "mean_compute_ms": 1919.358906665487
+  },
+  "adp": {
+    "cases": 30,
+    "orders": 611,
+    "assigned": 528,
+    "pending": 83,
+    "delivery_min": 119.00433333333334,
+    "response_min": 107.749,
+    "mean_compute_ms": 82.51824000180932
+  }
+}

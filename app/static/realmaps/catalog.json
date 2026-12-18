@@ -1,0 +1,82 @@
+[
+  {
+    "id": "kanas",
+    "name": "新疆 · 喀纳斯",
+    "subtitle": "景区公路与村落补给",
+    "bounds": [
+      87.015,
+      48.685,
+      87.075,
+      48.725
+    ],
+    "center": [
+      87.045,
+      48.705
+    ],
+    "source": {
+      "provider": "OpenStreetMap",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "license_url": "https://www.openstreetmap.org/copyright",
+      "download_url": "https://api.openstreetmap.org/api/0.6/map?bbox=87.015,48.685,87.075,48.725",
+      "retrieved_on": "2026-11-03",
+      "latest_element_edit": "2026-08-03T10:58:05Z",
+      "sha256": "882b77cfe38b03abde64d8665ba06120d13de4f6c197a19f5cef3a86da081deb",
+      "coordinate_system": "WGS84 / EPSG:4326",
+      "raw_file": "samples/realmaps/kanas.osm"
+    },
+    "stats": {
+      "downloaded_osm_nodes": 13577,
+      "downloaded_osm_ways": 260,
+      "candidate_graph_nodes": 101,
+      "candidate_graph_edges": 124,
+      "routable_nodes": 101,
+      "routable_edges": 124,
+      "omitted_disconnected_nodes": 0,
+      "excluded_access_ways": 1,
+      "total_length_km": 18.95
+    },
+    "dataset_url": "realmaps/kanas.json",
+    "background_url": "realmaps/kanas.svg"
+  },
+  {
+    "id": "lhasa",
+    "name": "西藏 · 拉萨",
+    "subtitle": "城区道路与片区配送",
+    "bounds": [
+      91.105,
+      29.64,
+      91.155,
+      29.67
+    ],
+    "center": [
+      91.13,
+      29.655
+    ],
+    "source": {
+      "provider": "OpenStreetMap",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "license_url": "https://www.openstreetmap.org/copyright",
+      "download_url": "https://api.openstreetmap.org/api/0.6/map?bbox=91.105,29.64,91.155,29.67",
+      "retrieved_on": "2026-11-03",
+      "latest_element_edit": "2026-10-26T16:01:05Z",
+      "sha256": "6949db590d0cff4d8bf35fde54770ded13ce5942d1dd4373c0eaa148eacac154",
+      "coordinate_system": "WGS84 / EPSG:4326",
+      "raw_file": "samples/realmaps/lhasa.osm"
+    },
+    "stats": {
+      "downloaded_osm_nodes": 24852,
+      "downloaded_osm_ways": 3564,
+      "candidate_graph_nodes": 780,
+      "candidate_graph_edges": 1000,
+      "routable_nodes": 728,
+      "routable_edges": 956,
+      "omitted_disconnected_nodes": 52,
+      "excluded_access_ways": 3,
+      "total_length_km": 133.137
+    },
+    "dataset_url": "realmaps/lhasa.json",
+    "background_url": "realmaps/lhasa.svg"
+  }
+]

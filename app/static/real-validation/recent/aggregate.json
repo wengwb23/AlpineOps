@@ -1,0 +1,52 @@
+{
+  "old": {
+    "windows": 27792,
+    "actual_orders": 136022,
+    "predicted_orders": 110160.79580000017,
+    "mae": 5.108505526770293,
+    "rmse": 13.743423705061927,
+    "bias": -0.9305269214162348,
+    "brier": 0.2817836478755119,
+    "positive_window_mae": 10.137293030761473
+  },
+  "recent": {
+    "windows": 27792,
+    "actual_orders": 136022,
+    "predicted_orders": 132113.3097000004,
+    "mae": 4.892590101468048,
+    "rmse": 12.918890469329824,
+    "bias": -0.14064084268854346,
+    "brier": 0.15258176492478437,
+    "positive_window_mae": 9.57039900151286
+  },
+  "historical": {
+    "windows": 27792,
+    "actual_orders": 136022,
+    "predicted_orders": 110660.11470172393,
+    "mae": 5.111987752477388,
+    "rmse": 13.739143681068976,
+    "bias": -0.9125606396904438,
+    "brier": null,
+    "positive_window_mae": 10.132800215484918
+  },
+  "zero": {
+    "windows": 27792,
+    "actual_orders": 136022,
+    "predicted_orders": 0.0,
+    "mae": 4.894286125503742,
+    "rmse": 16.542455976696225,
+    "bias": -4.894286125503742,
+    "brier": 0.35675734024179623,
+    "positive_window_mae": 13.71880988401412
+  },
+  "previous": {
+    "windows": 27792,
+    "actual_orders": 136022,
+    "predicted_orders": 141525,
+    "mae": 5.724704951065054,
+    "rmse": 17.769984371393956,
+    "bias": 0.19800662061024754,
+    "brier": null,
+    "positive_window_mae": 14.137468482097832
+  }
+}

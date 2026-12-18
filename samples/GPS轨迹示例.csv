@@ -1,0 +1,3 @@
+id,vehicle_id,lon,lat,measured_at,source,speed_kmh,heading,accuracy_m,battery
+GPS-DEMO-CSV-001,AV02,87.052,48.7154,2026-10-20T09:40:35+08:00,模拟GPS文件-非真实设备,12,32,5,64
+GPS-DEMO-CSV-002,AV02,87.0535,48.71696,2026-10-20T09:40:50+08:00,模拟GPS文件-非真实设备,12,32,5,64

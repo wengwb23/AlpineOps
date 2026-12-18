@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "SIMULATED",
+  "data_status": "SIMULATED_NOT_REAL_CONDITIONS",
+  "edge_conditions": [
+    {
+      "edge_id": "E01",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.05,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E02",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.04,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E03",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.08,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E04",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.06,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E05",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.05,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E06",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.08,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E07",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.04,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E08",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.09,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E09",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.07,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E10",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.1,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E11",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.15,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E12",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.16,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E13",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.18,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E14",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.07,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E15",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.2,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E16",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.14,
+      "updated_at_min": 0
+    },
+    {
+      "edge_id": "E17",
+      "odd_status": "INSIDE",
+      "reason": "模拟正常条件",
+      "risk": 0.06,
+      "updated_at_min": 0
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+.dv-hint{display:block;font-size:11px;line-height:1.4;color:#547064}.dv-hint.dv-invalid{color:#a52924;font-weight:650}[aria-invalid=true]{outline:2px solid #ba3e35;outline-offset:1px}.dv-config,.dv-events{padding:12px 15px;border:1px solid #cde2d6;background:#f2faf5;border-radius:10px;margin:10px 0;color:#264f3d}.dv-config p,.dv-events p{margin:6px 0;font-size:12px}.dv-events h2{font-size:15px;margin:0}.dv-events ol{max-height:200px;overflow:auto}.dv-stage .st-disruption,.dv-stage .st-advanced,.dv-stage #st-chart,.dv-stage #st-chart+p{display:none}.dv-stage .flow-fold:has(.st-disruption){display:none}#dv-settings[hidden]{display:none}
+#dv-event-current{order:1;background:#e2f3e9;color:#174d37;font-weight:650;font-size:12px;padding:7px 12px;margin:0;min-height:30px}.dv-stage .st-complete-note{display:none}
+.dv-error{background:#fff0ee;border:1px solid #e6b7b1;color:#9c3028;padding:10px;border-radius:8px}
+.mc-point.mc-new-demand circle{stroke:#a13392;stroke-width:3}

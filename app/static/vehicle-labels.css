@@ -1,0 +1,2 @@
+/* Vehicle identity stays visible independently of optional place-name labels. */
+.st-car-label text{font-family:'Segoe UI','Microsoft YaHei',sans-serif;letter-spacing:.2px;pointer-events:none}.st-car-label rect{filter:drop-shadow(0 1px 2px #173e2930)}.st-car-leader{pointer-events:none}.st-car:hover .st-car-label rect,.st-car:focus-visible .st-car-label rect{stroke-width:2}.mc-clean .st-car>.st-car-label{display:inline}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AlpineOps 算法原理报告</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f3;color:#14313d;font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}main{max-width:980px;margin:auto;padding:20px}
+header,section{background:white;margin:14px 0;padding:24px 32px;border-radius:12px}header{background:#143b49;color:white}h1,h2,h3{line-height:1.35}h2{color:#13646a}
+.flow{display:flex;gap:8px;flex-wrap:wrap}.flow span,.math{padding:8px 12px;background:#edf5f5;border-radius:6px}.math{font:1.05rem/1.7 Cambria,"Microsoft YaHei",serif;overflow:auto}
+figure{margin:18px 0}img{max-width:100%;max-height:430px;display:block;margin:auto}figcaption{font-size:.88rem;color:#415962}
+table{width:100%;border-collapse:collapse}th,td{padding:8px 10px;text-align:left;border-bottom:1px solid #ccdcdc}th{background:#edf5f5}
+a{color:#12616a}nav a{display:inline-block;margin-right:12px}@media print{body{background:white;font-size:10pt}header{background:white;color:#14313d}section,header{padding:8px}h2,h3{break-after:avoid}figure,table{break-inside:avoid}img{max-height:250px}}
+</style>
+<main><header><p>雪线之上 · 技术报告</p><h1>AlpineOps 算法原理</h1>
+<p>从风险加权路线规划，到动态派车与载重、时限感知 ADP</p>
+<p>摘要　平台先把地图上的道路转化为可计算的路径代价，再给订单安排车辆和顺序。新订单到达后，系统重排尚未出发的任务；需求预测生成未来订单情景，ADP 估计当前派车决定对未来配送的代价。</p></header>
+<section><nav><a href="#model">01 建模</a><a href="#static">02 静态路线</a><a href="#dynamic">03 动态调度</a><a href="#forecast">04 预测</a><a href="#adp">05 ADP</a><a href="#evidence">06 证据与配置</a></nav>
+<div class="flow"><span>路网与订单</span> → <span>可行路线与插单动作</span> → <span>预测未来需求</span> → <span>在线试算或 ADP 评分</span> → <span>派车与回放</span></div></section>
+<section id="model"><h2>01　把配送问题转化为图和约束</h2>
+<p>地图记为图 G=(V,E)，节点是配送站、收货点和路口。道路 e 的长度为 dₑ，风险评分为 rₑ，边代价为 dₑ(1+0.7rₑ)。用 Dijkstra 求给定两点之间的最小风险加权代价。实际距离和行驶时间分别累计。风险系数 0.7 是平台的固定设定。</p>
+<p>一笔订单由取货点、收货点、重量、释放时刻、服务时长和完成时限描述。以 t 为开始取货行程的时刻，若上一个任务在 C 分钟结束，订单在 r 分钟释放，则 t 至少为 max(C,r)。沿「车辆当前位置 → 配送站 → 收货点」累计行驶时间，再加服务时间校验完成时限；车辆载重与路网可达性也必须满足。</p></section>
+<section id="static"><h2>02　静态 VRP：贪心初解与模拟退火</h2>
+<p>一批订单已知时，先用贪心插入构造初解。若把 i 插到 a、b 之间，局部路线代价改变量为 D(a,i)+D(i,b)−D(a,b)。实际试插还会重新评估受影响的路线，因为后续到达时刻和车辆使用情况也可能改变。</p>
+<p>然后对现有方案做局部修改，重新计算包含风险加权路程、用车及约束罚项的评分。温度 T 下，评分增加 ΔJ&gt;0 的方案以 exp(−ΔJ/T) 的概率被接受。前期允许暂时走远一点，从而探索其他路线；后期降低温度以稳定结果。有限时间内得到的是启发式解。</p>
+<figure><img alt="贪心插入原理图" src="RealDataValidation/reports/principle_insertion.png"><figcaption>图 1　贪心插入。后续任务也会受插入位置影响。</figcaption></figure></section>
+<section id="dynamic"><h2>03　动态 DVRP：生成可以执行的动作</h2>
+<p>订单到达时锁定已开始任务，按优先级和时限重排未开始的队列。一个动作 a 指定车辆和插入位置。直接插单失败时，系统在有限的搜索预算内尝试移动一笔未出发任务，为当前订单腾出位置。可选的混合车队规则允许大车短暂等待轻货，在时限不足时提前出发。现行动态执行逐单取货，暂缓用于保留改派机会。</p>
+<p>设 Aᵢ(x) 是计划 x 中订单 i 的到达收货时刻，rᵢ 是释放时刻。等待对照对每次插入计算已知订单总等待变化，预测模式还对未来状态的变化计价。</p>
+<div class="math">W(x) = Σᵢ [Aᵢ(x) − rᵢ]　　评分(a) = W(xᵃ) − W(x) + V(xᵃ) − V(x)</div>
+<p>xᵃ 表示候选插入完成后的车队方案。新订单自己的等待和它对原队列的延误都计入第一项。V 由在线试算或 ADP 给出。</p></section>
+<section id="forecast"><h2>04　需求预测：未来可能来什么单</h2>
+<h3>Gamma–Poisson 与 Dirichlet</h3>
+<p>以 15 分钟为一个时段。订单速率 λ 未知，给定 λ 时，未来 h 分钟来单量服从 Poisson(hλ)。若累计见到 n 单、累计观察 T 分钟，Gamma 后验参数为 (α₀+n, β₀+T)，第二项为率参数。未来来单数的后验期望为 h(α₀+n)/(β₀+T)。时钟推进会增加观察时长，新订单到达会增加计数。</p>
+<p>分区概率用 Dirichlet 模型更新。区域 z 的预测概率均值为 (n_z+sπ_z)/(n+s)，其中 n_z 为该时段区域计数，π_z 为候选节点占比，s 为先验强度。模拟未来时先抽速率与笔数，再为订单抽样时间和地点。自适应选项根据上一完整时段的实际来单量修正当前强度。</p>
+<h3>近期批次预测</h3>
+<p>近期模型从相同时段的历史日期抽取整批订单，基础权重随日期远近衰减，并根据当前已观察到的来单情况调整。它保留历史批次中的时间和地点关联。预测结果可拆解为「有单概率 × 有单时平均数量」。对于需要试算的假想订单，重量、服务时间和时限可从历史或已知任务对齐。</p></section>
+<section id="adp"><h2>05　近似动态规划：现在这样派车，未来代价是多少</h2>
+<h3>先理解在线情景试算</h3>
+<p>对每个候选方案，用同一批未来情景试插新订单，计算额外等待和无法安排的订单罚分。V 是这些成本在各情景上的平均值。候选方案多时，同一轮会反复模拟大量路线。</p>
+<h3>训练与运行</h3>
+<p>对训练案例，记录每个候选动作执行后、未来订单尚未实际出现时的状态。用在线试算生成目标成本 y，提取需求量、车辆忙碌时间、排队任务和热点响应能力等特征 φ。新版先在同一次派车决策内部对特征和目标做中心化，再做岭回归，让训练更贴近运行时对候选方案差值的比较。</p>
+<div class="math">V̂(s) = b + θᵀφ(s)　　训练：最小化　均方误差 + λ‖θ‖²</div>
+<p>旧模型会把靠近热点的车计入覆盖，即使它的载重不足。新版只考虑能承运代表性未来订单的车辆，并估计这些车赶上时限的概率。设未来订单在长度 H 的窗口内均匀释放，车辆还要忙 b 分钟，取送和服务需要 d 分钟，订单释放后允许 ℓ 分钟完成。当 d≤ℓ 时，超时概率近似为 clip((b+d−ℓ)/H, 0, 1)；当 d&gt;ℓ 时，超时概率取 1。该量作为覆盖成本的近似特征，训练标签仍由完整情景试算产生。</p>
+<p>运行时，ADP 对候选状态求一次价值函数，比较 V̂(xᵃ)−V̂(x)。采样情景全为空时直接返回零未来成本。正式内置模型使用固定强度贝叶斯预测、15 分钟窗口、16 组情景和对齐的任务属性。模型参数在运行中冻结。在线试算使用同一套配置作为对照。</p></section>
+<section id="evidence"><h2>06　实验见证与适用条件</h2>
+<table><thead><tr><th>对照</th><th>验证结果</th><th>该结果说明什么</th></tr></thead><tbody>
+<tr><td>LaDe 单车，原 ADP 对在线试算</td><td>均送达 528 单，平均计算耗时 1,555 → 148 ms</td><td>原 ADP 能在这批案例中降低求解开销。</td></tr>
+<tr><td>六种随机分布，1,440 个双车案例</td><td>不预测 989 单，在线试算 1,383 单，新版 ADP 1,322 单重货按时送达</td><td>新版保留约 85% 的在线试算送达增量，增量来自混合载重车队。中位计算耗时 6.24 → 4.94 ms。</td></tr>
+<tr><td>来单率突升</td><td>在线试算 336 单，新版 ADP 297 单</td><td>离线近似在分布突变时可能漏掉重要的留车动作。</td></tr>
+</tbody></table>
+<p>这些数字针对所列回放设定。LaDe 回放使用真实接单事件与地理坐标，车辆、时限和行驶方式来自仿真；多分布试验使用双车模拟。实验 ADP 对地理结构和需求变化的泛化仍需以现场任务验证。</p>
+<p>进入平台「动态需求 → 需求预测与学习」，开启预测并选择「原贝叶斯预测」，再勾选「同时比较载重与时限感知 ADP」。运行后选择「ADP 后续成本」查看路线、插单评分和汇总。近期批次预测仍可独立运行。</p>
+<p><a href="RealDataValidation/lade_latest/index.html">LaDe ADP 对照</a> · <a href="RealDataValidation/adp_distribution_stress/summary.json">六种随机分布汇总</a> · <a href="RealDataValidation/adaptive_validation/index.html">自适应预测和混合策略试验</a></p>
+</section></main></html>

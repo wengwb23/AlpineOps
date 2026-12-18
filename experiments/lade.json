@@ -1,0 +1,272 @@
+{
+  "live_files_sha256": {
+    "dynamic_dispatch.py": "3326dffeca64e655b848e01896b5a84bc4d1ea8b50e14e1fdac2440acc33cfba",
+    "snowline.py": "82ceb3baa9550ddf550c48aec63df68c6c8122afab65bd5e38171606ca33b606",
+    "demand_forecast.py": "25b0ebe34d500c1de724951b283af84b02aef161336dbec3bc37b501f1d903be",
+    "task_attributes.py": "fa2be045aeec00599c98871ff784514396dc67bae375d25ef711aacd24c70052",
+    "adp_value.py": "6c327525893e49e60d920a6900935d362462ae68866b89116f44fd46a7faa51b",
+    "models/adp_value.json": "4e6a0f063b19d8e1fd4b9b7c2020dbc3e4ea938d6776c1306cc1be332c60377c"
+  },
+  "dataset": {
+    "valid_rows": 4514661,
+    "city_rows": {
+      "jl": 31415,
+      "yt": 206431,
+      "cq": 931351,
+      "hz": 1861600,
+      "sh": 1483864
+    },
+    "source_hashes": {
+      "jl": "12e2cf4664dd5b4475d39dddee8872f5a03b3082f08f0eece7f103baee6c6e73",
+      "yt": "aa5bca7fdaa8c89d4ab50a2ed2b94fb09f608acc49fc1108a1a612e9c0f5a7ad",
+      "cq": "114a35e9a31f817a3c9efb8513924688706bcedfa85ccd69df696eb5e8eddea2",
+      "hz": "9969df2a5c79dadc6149c384e3632eccc0417d01a2575a74db2310e786541c22",
+      "sh": "da875abddbb01ac324106b9b9ce33181e5e8530e77359a12ee68567fd1cc3bbf"
+    }
+  },
+  "adp_training": {
+    "method": "one-step approximate policy improvement with offline linear post-decision VFA fitted to baseline-policy Monte Carlo rollout costs",
+    "horizon": 15,
+    "source": "LaDe五城市测试前历史回放",
+    "training_episodes": 25,
+    "validation_episodes": 10,
+    "training_target": "expected additional waiting plus unserved hypothetical-task penalty under the existing feasible insertion rollout; forecast samples use history only"
+  },
+  "orders": 611,
+  "dynamic_orders": 546,
+  "overall": {
+    "response": {
+      "orders": 611,
+      "delivered": 528,
+      "pending": 83,
+      "on_time_pct": 86.41571194762685,
+      "km": 2460.625,
+      "mean_delivery_order_min": 116.24125737833091,
+      "mean_response_day_min": 107.749,
+      "mean_ms": 132.6795899993158,
+      "median_ms": 44.678250000288244,
+      "relocation_events": 0
+    },
+    "predictive": {
+      "orders": 611,
+      "delivered": 528,
+      "pending": 83,
+      "on_time_pct": 86.41571194762685,
+      "km": 2461.656,
+      "mean_delivery_order_min": 116.26522981947556,
+      "mean_response_day_min": 107.75533333333334,
+      "mean_ms": 1555.0727099985427,
+      "median_ms": 413.39300000981893,
+      "relocation_events": 0
+    },
+    "adp": {
+      "orders": 611,
+      "delivered": 528,
+      "pending": 83,
+      "on_time_pct": 86.41571194762685,
+      "km": 2460.625,
+      "mean_delivery_order_min": 116.24125737833091,
+      "mean_response_day_min": 107.749,
+      "mean_ms": 147.5203533322201,
+      "median_ms": 62.824050000926945,
+      "relocation_events": 0
+    }
+  },
+  "city": {
+    "jl": {
+      "response": {
+        "orders": 114,
+        "delivered": 103,
+        "pending": 11,
+        "on_time_pct": 90.35087719298245,
+        "km": 330.33000000000004,
+        "mean_delivery_order_min": 128.57321804177383,
+        "mean_response_day_min": 113.69833333333334,
+        "mean_ms": 165.24521666724468,
+        "median_ms": 37.94760000164388,
+        "relocation_events": 0
+      },
+      "predictive": {
+        "orders": 114,
+        "delivered": 103,
+        "pending": 11,
+        "on_time_pct": 90.35087719298245,
+        "km": 330.33000000000004,
+        "mean_delivery_order_min": 128.57321804177383,
+        "mean_response_day_min": 113.69833333333334,
+        "mean_ms": 5413.171299995156,
+        "median_ms": 1387.925199996971,
+        "relocation_events": 0
+      },
+      "adp": {
+        "orders": 114,
+        "delivered": 103,
+        "pending": 11,
+        "on_time_pct": 90.35087719298245,
+        "km": 330.33000000000004,
+        "mean_delivery_order_min": 128.57321804177383,
+        "mean_response_day_min": 113.69833333333334,
+        "mean_ms": 213.59669999704542,
+        "median_ms": 59.880699998757336,
+        "relocation_events": 0
+      }
+    },
+    "yt": {
+      "response": {
+        "orders": 126,
+        "delivered": 68,
+        "pending": 58,
+        "on_time_pct": 53.96825396825397,
+        "km": 671.0229999999999,
+        "mean_delivery_order_min": 198.16439915616195,
+        "mean_response_day_min": 169.825,
+        "mean_ms": 295.8391166660779,
+        "median_ms": 138.46280000143452,
+        "relocation_events": 0
+      },
+      "predictive": {
+        "orders": 126,
+        "delivered": 68,
+        "pending": 58,
+        "on_time_pct": 53.96825396825397,
+        "km": 671.0229999999999,
+        "mean_delivery_order_min": 198.17203954725363,
+        "mean_response_day_min": 169.745,
+        "mean_ms": 765.6713000033051,
+        "median_ms": 797.8621000002022,
+        "relocation_events": 0
+      },
+      "adp": {
+        "orders": 126,
+        "delivered": 68,
+        "pending": 58,
+        "on_time_pct": 53.96825396825397,
+        "km": 671.0229999999999,
+        "mean_delivery_order_min": 198.16439915616195,
+        "mean_response_day_min": 169.825,
+        "mean_ms": 282.9006999988148,
+        "median_ms": 143.08429999800865,
+        "relocation_events": 0
+      }
+    },
+    "cq": {
+      "response": {
+        "orders": 127,
+        "delivered": 127,
+        "pending": 0,
+        "on_time_pct": 100.0,
+        "km": 652.597,
+        "mean_delivery_order_min": 128.83904437649545,
+        "mean_response_day_min": 111.90833333333333,
+        "mean_ms": 50.10694999994788,
+        "median_ms": 37.476049990800675,
+        "relocation_events": 0
+      },
+      "predictive": {
+        "orders": 127,
+        "delivered": 127,
+        "pending": 0,
+        "on_time_pct": 100.0,
+        "km": 652.597,
+        "mean_delivery_order_min": 128.83904437649545,
+        "mean_response_day_min": 111.90833333333333,
+        "mean_ms": 807.5802833288132,
+        "median_ms": 449.52035000460455,
+        "relocation_events": 0
+      },
+      "adp": {
+        "orders": 127,
+        "delivered": 127,
+        "pending": 0,
+        "on_time_pct": 100.0,
+        "km": 652.597,
+        "mean_delivery_order_min": 128.83904437649545,
+        "mean_response_day_min": 111.90833333333333,
+        "mean_ms": 68.56931666698074,
+        "median_ms": 50.70084999897517,
+        "relocation_events": 0
+      }
+    },
+    "hz": {
+      "response": {
+        "orders": 111,
+        "delivered": 97,
+        "pending": 14,
+        "on_time_pct": 87.38738738738739,
+        "km": 501.947,
+        "mean_delivery_order_min": 135.5048624358038,
+        "mean_response_day_min": 114.21333333333334,
+        "mean_ms": 100.53986666268126,
+        "median_ms": 46.12989999441197,
+        "relocation_events": 0
+      },
+      "predictive": {
+        "orders": 111,
+        "delivered": 97,
+        "pending": 14,
+        "on_time_pct": 87.38738738738739,
+        "km": 502.978,
+        "mean_delivery_order_min": 135.62999544951666,
+        "mean_response_day_min": 114.325,
+        "mean_ms": 681.4682166683875,
+        "median_ms": 331.9384499991429,
+        "relocation_events": 0
+      },
+      "adp": {
+        "orders": 111,
+        "delivered": 97,
+        "pending": 14,
+        "on_time_pct": 87.38738738738739,
+        "km": 501.947,
+        "mean_delivery_order_min": 135.5048624358038,
+        "mean_response_day_min": 114.21333333333334,
+        "mean_ms": 111.2210833307472,
+        "median_ms": 58.929249993525445,
+        "relocation_events": 0
+      }
+    },
+    "sh": {
+      "response": {
+        "orders": 133,
+        "delivered": 133,
+        "pending": 0,
+        "on_time_pct": 100.0,
+        "km": 304.728,
+        "mean_delivery_order_min": 38.72656393044443,
+        "mean_response_day_min": 29.1,
+        "mean_ms": 51.66680000062721,
+        "median_ms": 49.304300009680446,
+        "relocation_events": 0
+      },
+      "predictive": {
+        "orders": 133,
+        "delivered": 133,
+        "pending": 0,
+        "on_time_pct": 100.0,
+        "km": 304.728,
+        "mean_delivery_order_min": 38.72656393044443,
+        "mean_response_day_min": 29.1,
+        "mean_ms": 107.47244999705192,
+        "median_ms": 108.28349999792408,
+        "relocation_events": 0
+      },
+      "adp": {
+        "orders": 133,
+        "delivered": 133,
+        "pending": 0,
+        "on_time_pct": 100.0,
+        "km": 304.728,
+        "mean_delivery_order_min": 38.72656393044443,
+        "mean_response_day_min": 29.1,
+        "mean_ms": 61.31396666751243,
+        "median_ms": 59.079149999888614,
+        "relocation_events": 0
+      }
+    }
+  },
+  "paired": {
+    "equal_delivery_sets": 30,
+    "equal_delivery_set_all_three": 30,
+    "adp_faster": 28
+  }
+}

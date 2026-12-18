@@ -1,0 +1,113 @@
+[
+  {
+    "scenario": {
+      "id": "valley",
+      "name": "山谷日常配送",
+      "vehicles": 6,
+      "orders": 18,
+      "tag": "入门演示",
+      "description": "三站协同，沿湖岸与林区完成常规补给。"
+    },
+    "nodes": 49,
+    "roads": 83,
+    "solve_ms": 30,
+    "disruption_edge": "R032",
+    "status": "SUCCESS",
+    "objective": {
+      "total_distance_km": 120.345,
+      "risk_weighted_cost": 134.424,
+      "vehicles_used": 6,
+      "constraint_violations": 0,
+      "feasible": true
+    },
+    "baseline": {
+      "total_distance_km": 125.44,
+      "risk_weighted_cost": 141.612,
+      "vehicles_used": 6,
+      "constraint_violations": 0,
+      "feasible": true
+    },
+    "after_status": "SUCCESS",
+    "after": {
+      "total_distance_km": 125.388,
+      "risk_weighted_cost": 139.254,
+      "vehicles_used": 6,
+      "constraint_violations": 0,
+      "feasible": true
+    }
+  },
+  {
+    "scenario": {
+      "id": "ridge",
+      "name": "雪岭多站协同",
+      "vehicles": 9,
+      "orders": 27,
+      "tag": "复杂地形",
+      "description": "高海拔路段限速，山口封闭，车队择路绕行。"
+    },
+    "nodes": 49,
+    "roads": 83,
+    "solve_ms": 94,
+    "disruption_edge": "R016",
+    "status": "SUCCESS",
+    "objective": {
+      "total_distance_km": 178.661,
+      "risk_weighted_cost": 200.709,
+      "vehicles_used": 9,
+      "constraint_violations": 0,
+      "feasible": true
+    },
+    "baseline": {
+      "total_distance_km": 178.661,
+      "risk_weighted_cost": 200.709,
+      "vehicles_used": 9,
+      "constraint_violations": 0,
+      "feasible": true
+    },
+    "after_status": "SUCCESS",
+    "after": {
+      "total_distance_km": 185.236,
+      "risk_weighted_cost": 207.436,
+      "vehicles_used": 9,
+      "constraint_violations": 0,
+      "feasible": true
+    }
+  },
+  {
+    "scenario": {
+      "id": "summit",
+      "name": "全域高峰调度",
+      "vehicles": 12,
+      "orders": 36,
+      "tag": "推荐演示",
+      "description": "三站十二车，密集订单与多条禁行道路共同约束。"
+    },
+    "nodes": 49,
+    "roads": 83,
+    "solve_ms": 144,
+    "disruption_edge": "R027",
+    "status": "SUCCESS",
+    "objective": {
+      "total_distance_km": 255.187,
+      "risk_weighted_cost": 286.628,
+      "vehicles_used": 12,
+      "constraint_violations": 0,
+      "feasible": true
+    },
+    "baseline": {
+      "total_distance_km": 257.82,
+      "risk_weighted_cost": 294.112,
+      "vehicles_used": 12,
+      "constraint_violations": 0,
+      "feasible": true
+    },
+    "after_status": "SUCCESS",
+    "after": {
+      "total_distance_km": 266.091,
+      "risk_weighted_cost": 297.925,
+      "vehicles_used": 12,
+      "constraint_violations": 0,
+      "feasible": true
+    }
+  }
+]

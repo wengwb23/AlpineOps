@@ -1,0 +1,10 @@
+{
+  "kind": "roads",
+  "records": [
+    {
+      "id": "R04",
+      "status": "blocked",
+      "reason": "模拟上报：路段落石，等待外部清障确认"
+    }
+  ]
+}

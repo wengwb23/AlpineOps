@@ -1,0 +1,22 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const dir=path.join(__dirname,'../app/static');
+const seed=JSON.parse(fs.readFileSync(path.join(__dirname,'studio-state.json'),'utf8'));
+const root={innerHTML:''},calls=[];
+const ctx={console,performance,setTimeout,clearTimeout,setInterval:()=>0,clearInterval,window:{addEventListener(){},scrollTo(){}},document:{querySelector:k=>k==='#app'?root:k==='#st-map'?null:{addEventListener(){}},querySelectorAll:()=>[],addEventListener(){}},fetch:async(url,opts)=>{calls.push([url,opts]);return {ok:true,json:async()=>structuredClone(url==='/api/state'?seed:url==='/api/maps'?{maps:[{id:'saved-test',name:'保存的测试方案',vehicle_count:12}]}:{ok:true,state:seed})};}};
+vm.createContext(ctx);
+for(const f of ['app.js','snowline_ui.js','dispatch_visual.js','studio.js','realmaps.js','operations.js'])vm.runInContext(fs.readFileSync(path.join(dir,f),'utf8'),ctx);
+const run=s=>vm.runInContext(s,ctx);
+run('RG.open=false');
+(async()=>{
+ await new Promise(setImmediate);
+ run('view="overview";render()');
+ assert(root.innerHTML.includes('方案回放地图'));assert(root.innerHTML.includes('保存的测试方案'));
+ run('ST.minute=stEnd();render()');assert(root.innerHTML.includes('36 / 36'));
+ run('view="fleet";render()');assert(root.innerHTML.includes('<progress'));
+ run('view="orders";render()');assert(root.innerHTML.includes('任务明细'));
+ run('OP.search="not-a-real-task";render()');assert(root.innerHTML.includes('没有匹配任务'));
+ await run('handle("op-saved:saved-test")');
+ assert(calls.some(([url,opts])=>url==='/api/maps/switch'&&JSON.parse(opts.body).map_id==='saved-test'));
+ assert(root.innerHTML.includes('切换地图环境'));assert(root.innerHTML.includes('山地车队 · 仿真演示台'));
+ console.log('Operations pages: shared replay, load bars, task filters, saved workspace switch and dispatch rendering passed.');
+})().catch(e=>{console.error(e);process.exitCode=1});

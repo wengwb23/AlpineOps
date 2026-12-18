@@ -1,0 +1,241 @@
+{
+  "version": "adp-rollout-v1",
+  "features": [
+    "bias",
+    "demand",
+    "mean_busy",
+    "min_busy",
+    "max_busy",
+    "busy_square",
+    "queued",
+    "known_wait",
+    "expected_response",
+    "demand_busy",
+    "late_pressure"
+  ],
+  "mean": [
+    0.0,
+    1.5250229124236225,
+    3.17764033131245,
+    3.17764033131245,
+    3.17764033131245,
+    17.103042445726135,
+    1.7018839103869654,
+    2.4907499810287934,
+    7.624716960601634,
+    5.386247247680332,
+    0.037151523061117867
+  ],
+  "scale": [
+    1.0,
+    1.4154959650891903,
+    2.6468177818925613,
+    2.6468177818925613,
+    2.6468177818925613,
+    24.693897359910288,
+    0.9663253273377259,
+    2.3622615495383674,
+    8.399078248206612,
+    6.811822929763242,
+    0.1871079755348283
+  ],
+  "weights": [
+    459.28371723113753,
+    149.35348747915864,
+    20.670456160930904,
+    20.670456160930886,
+    20.67045616093091,
+    19.614551738791068,
+    -10.560672605956091,
+    -5.499855195472365,
+    139.2447919734933,
+    141.55917146967346,
+    0.33445528805869684
+  ],
+  "samples": 982,
+  "metadata": {
+    "method": "one-step approximate policy improvement with offline linear post-decision VFA fitted to baseline-policy Monte Carlo rollout costs",
+    "horizon": 15,
+    "source": "LaDe五城市测试前历史回放",
+    "training_episodes": 25,
+    "train_dates": [
+      {
+        "city": "jl",
+        "day": "0730",
+        "courier": "4849",
+        "orders": 29,
+        "history_end": "0729"
+      },
+      {
+        "city": "jl",
+        "day": "0604",
+        "courier": "435",
+        "orders": 10,
+        "history_end": "0603"
+      },
+      {
+        "city": "jl",
+        "day": "0801",
+        "courier": "4849",
+        "orders": 32,
+        "history_end": "0731"
+      },
+      {
+        "city": "jl",
+        "day": "0707",
+        "courier": "4474",
+        "orders": 8,
+        "history_end": "0706"
+      },
+      {
+        "city": "jl",
+        "day": "0906",
+        "courier": "1558",
+        "orders": 13,
+        "history_end": "0905"
+      },
+      {
+        "city": "yt",
+        "day": "0516",
+        "courier": "570",
+        "orders": 7,
+        "history_end": "0515"
+      },
+      {
+        "city": "yt",
+        "day": "0725",
+        "courier": "570",
+        "orders": 13,
+        "history_end": "0724"
+      },
+      {
+        "city": "yt",
+        "day": "0518",
+        "courier": "1147",
+        "orders": 22,
+        "history_end": "0517"
+      },
+      {
+        "city": "yt",
+        "day": "0726",
+        "courier": "3135",
+        "orders": 31,
+        "history_end": "0619"
+      },
+      {
+        "city": "yt",
+        "day": "0904",
+        "courier": "3478",
+        "orders": 39,
+        "history_end": "0903"
+      },
+      {
+        "city": "cq",
+        "day": "0713",
+        "courier": "4571",
+        "orders": 20,
+        "history_end": "0712"
+      },
+      {
+        "city": "cq",
+        "day": "0717",
+        "courier": "4571",
+        "orders": 22,
+        "history_end": "0716"
+      },
+      {
+        "city": "cq",
+        "day": "0920",
+        "courier": "2278",
+        "orders": 12,
+        "history_end": "0919"
+      },
+      {
+        "city": "cq",
+        "day": "0710",
+        "courier": "587",
+        "orders": 17,
+        "history_end": "0708"
+      },
+      {
+        "city": "cq",
+        "day": "0608",
+        "courier": "3983",
+        "orders": 30,
+        "history_end": "0607"
+      },
+      {
+        "city": "hz",
+        "day": "0906",
+        "courier": "1415",
+        "orders": 26,
+        "history_end": "0905"
+      },
+      {
+        "city": "hz",
+        "day": "0601",
+        "courier": "2407",
+        "orders": 16,
+        "history_end": "0531"
+      },
+      {
+        "city": "hz",
+        "day": "0829",
+        "courier": "1415",
+        "orders": 20,
+        "history_end": "0828"
+      },
+      {
+        "city": "hz",
+        "day": "0919",
+        "courier": "1757",
+        "orders": 25,
+        "history_end": "0918"
+      },
+      {
+        "city": "hz",
+        "day": "0923",
+        "courier": "1836",
+        "orders": 8,
+        "history_end": "0922"
+      },
+      {
+        "city": "sh",
+        "day": "0807",
+        "courier": "1452",
+        "orders": 16,
+        "history_end": "0803"
+      },
+      {
+        "city": "sh",
+        "day": "0814",
+        "courier": "3989",
+        "orders": 37,
+        "history_end": "0813"
+      },
+      {
+        "city": "sh",
+        "day": "0914",
+        "courier": "1452",
+        "orders": 19,
+        "history_end": "0913"
+      },
+      {
+        "city": "sh",
+        "day": "0706",
+        "courier": "1452",
+        "orders": 33,
+        "history_end": "0705"
+      },
+      {
+        "city": "sh",
+        "day": "0608",
+        "courier": "655",
+        "orders": 33,
+        "history_end": "0607"
+      }
+    ],
+    "validation_episodes": 10,
+    "training_target": "expected additional waiting plus unserved hypothetical-task penalty under the existing feasible insertion rollout; forecast samples use history only"
+  }
+}

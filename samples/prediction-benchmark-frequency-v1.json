@@ -1,0 +1,1576 @@
+{
+  "description": "独立模拟历史训练；20–39 种子用于多次验证。每场景18初始订单、8新增需求、6辆车，喀纳斯固定地图。预测目标为送达等待，动态基准目标为风险加权里程，另列相同等待目标去预测项的消融对照。",
+  "seeds": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "profiles": {
+    "uniform": {
+      "reactive": {
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 81.7857,
+        "mean_delivery_min": 33.928,
+        "mean_dynamic_response_min": 20.3745
+      },
+      "predictive": {
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 86.1086,
+        "mean_delivery_min": 27.7385,
+        "mean_dynamic_response_min": 7.869
+      },
+      "without_forecast": {
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 86.008,
+        "mean_delivery_min": 27.207,
+        "mean_dynamic_response_min": 8.384
+      },
+      "forecast": {
+        "top_zone_hit_rate": 39.375,
+        "mean_log_loss": 1.7808,
+        "uniform_log_loss": 1.729,
+        "count_mae": 0.5848
+      },
+      "predictive_response_better_runs": 20
+    },
+    "hotspots": {
+      "reactive": {
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 79.3725,
+        "mean_delivery_min": 34.224,
+        "mean_dynamic_response_min": 23.231
+      },
+      "predictive": {
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.6339,
+        "mean_delivery_min": 27.1275,
+        "mean_dynamic_response_min": 7.2895
+      },
+      "without_forecast": {
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.4586,
+        "mean_delivery_min": 26.821,
+        "mean_dynamic_response_min": 8.786
+      },
+      "forecast": {
+        "top_zone_hit_rate": 43.75,
+        "mean_log_loss": 1.5825,
+        "uniform_log_loss": 1.8151,
+        "count_mae": 0.5275
+      },
+      "predictive_response_better_runs": 20
+    }
+  },
+  "runs": [
+    {
+      "profile": "uniform",
+      "seed": 20,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 94.437,
+        "mean_delivery_min": 39.08,
+        "mean_dynamic_response_min": 37.32
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 97.476,
+        "mean_delivery_min": 32.29,
+        "mean_dynamic_response_min": 21.5
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 98.17,
+        "mean_delivery_min": 31.14,
+        "mean_dynamic_response_min": 16.38
+      },
+      "forecast": {
+        "top_zone_hit_rate": 25.0,
+        "mean_log_loss": 1.485,
+        "uniform_log_loss": 1.6221,
+        "count_mae": 0.9172
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 21,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 80.854,
+        "mean_delivery_min": 33.58,
+        "mean_dynamic_response_min": 19.05
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.568,
+        "mean_delivery_min": 26.94,
+        "mean_dynamic_response_min": 8.49
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.147,
+        "mean_delivery_min": 27.38,
+        "mean_dynamic_response_min": 10.62
+      },
+      "forecast": {
+        "top_zone_hit_rate": 25.0,
+        "mean_log_loss": 1.8127,
+        "uniform_log_loss": 1.7889,
+        "count_mae": 0.6742
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 22,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 77.937,
+        "mean_delivery_min": 35.55,
+        "mean_dynamic_response_min": 20.94
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.961,
+        "mean_delivery_min": 26.42,
+        "mean_dynamic_response_min": 4.15
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 80.845,
+        "mean_delivery_min": 25.9,
+        "mean_dynamic_response_min": 7.17
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 1.6846,
+        "uniform_log_loss": 1.8718,
+        "count_mae": 0.4039
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 23,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.623,
+        "mean_delivery_min": 31.98,
+        "mean_dynamic_response_min": 23.54
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 89.965,
+        "mean_delivery_min": 27.52,
+        "mean_dynamic_response_min": 7.26
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 88.277,
+        "mean_delivery_min": 26.94,
+        "mean_dynamic_response_min": 8.32
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 1.5056,
+        "uniform_log_loss": 1.5612,
+        "count_mae": 0.6772
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 24,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 74.612,
+        "mean_delivery_min": 32.34,
+        "mean_dynamic_response_min": 20.96
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 79.892,
+        "mean_delivery_min": 26.0,
+        "mean_dynamic_response_min": 2.66
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 80.472,
+        "mean_delivery_min": 25.72,
+        "mean_dynamic_response_min": 3.39
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.583,
+        "uniform_log_loss": 1.4392,
+        "count_mae": 0.3939
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 25,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 80.12,
+        "mean_delivery_min": 31.4,
+        "mean_dynamic_response_min": 22.4
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.881,
+        "mean_delivery_min": 26.6,
+        "mean_dynamic_response_min": 6.96
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 85.102,
+        "mean_delivery_min": 26.93,
+        "mean_dynamic_response_min": 7.88
+      },
+      "forecast": {
+        "top_zone_hit_rate": 12.5,
+        "mean_log_loss": 2.264,
+        "uniform_log_loss": 2.0643,
+        "count_mae": 0.5425
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 26,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 74.391,
+        "mean_delivery_min": 29.79,
+        "mean_dynamic_response_min": 11.87
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 77.353,
+        "mean_delivery_min": 25.36,
+        "mean_dynamic_response_min": 3.21
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 78.773,
+        "mean_delivery_min": 25.13,
+        "mean_dynamic_response_min": 4.03
+      },
+      "forecast": {
+        "top_zone_hit_rate": 62.5,
+        "mean_log_loss": 1.5783,
+        "uniform_log_loss": 1.5955,
+        "count_mae": 0.4539
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 27,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 75.483,
+        "mean_delivery_min": 37.03,
+        "mean_dynamic_response_min": 22.95
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 80.585,
+        "mean_delivery_min": 25.12,
+        "mean_dynamic_response_min": 2.1
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 81.072,
+        "mean_delivery_min": 25.01,
+        "mean_dynamic_response_min": 4.33
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 2.0531,
+        "uniform_log_loss": 1.9665,
+        "count_mae": 0.7264
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 28,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.564,
+        "mean_delivery_min": 34.2,
+        "mean_dynamic_response_min": 20.94
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 85.369,
+        "mean_delivery_min": 29.07,
+        "mean_dynamic_response_min": 10.92
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 86.913,
+        "mean_delivery_min": 28.85,
+        "mean_dynamic_response_min": 11.77
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 1.7587,
+        "uniform_log_loss": 1.6924,
+        "count_mae": 0.6781
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 29,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 85.786,
+        "mean_delivery_min": 35.01,
+        "mean_dynamic_response_min": 15.57
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 90.791,
+        "mean_delivery_min": 29.41,
+        "mean_dynamic_response_min": 11.11
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 90.791,
+        "mean_delivery_min": 27.06,
+        "mean_dynamic_response_min": 9.15
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.2838,
+        "uniform_log_loss": 1.4082,
+        "count_mae": 0.4642
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 30,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 81.038,
+        "mean_delivery_min": 35.69,
+        "mean_dynamic_response_min": 21.33
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 85.827,
+        "mean_delivery_min": 26.56,
+        "mean_dynamic_response_min": 5.27
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 85.751,
+        "mean_delivery_min": 26.12,
+        "mean_dynamic_response_min": 10.93
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.5824,
+        "uniform_log_loss": 1.6248,
+        "count_mae": 0.5505
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 31,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 79.054,
+        "mean_delivery_min": 33.8,
+        "mean_dynamic_response_min": 22.67
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.523,
+        "mean_delivery_min": 29.47,
+        "mean_dynamic_response_min": 11.82
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.115,
+        "mean_delivery_min": 29.31,
+        "mean_dynamic_response_min": 14.98
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.8097,
+        "uniform_log_loss": 1.7198,
+        "count_mae": 0.7272
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 32,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 86.356,
+        "mean_delivery_min": 33.85,
+        "mean_dynamic_response_min": 20.61
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 90.263,
+        "mean_delivery_min": 30.34,
+        "mean_dynamic_response_min": 14.73
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 90.066,
+        "mean_delivery_min": 29.18,
+        "mean_dynamic_response_min": 11.58
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 1.8202,
+        "uniform_log_loss": 1.7043,
+        "count_mae": 0.6017
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 33,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.475,
+        "mean_delivery_min": 33.18,
+        "mean_dynamic_response_min": 24.29
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 87.093,
+        "mean_delivery_min": 27.05,
+        "mean_dynamic_response_min": 2.89
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 87.243,
+        "mean_delivery_min": 26.72,
+        "mean_dynamic_response_min": 5.08
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.4632,
+        "uniform_log_loss": 1.4698,
+        "count_mae": 0.5375
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 34,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 79.474,
+        "mean_delivery_min": 35.85,
+        "mean_dynamic_response_min": 18.94
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.988,
+        "mean_delivery_min": 28.56,
+        "mean_dynamic_response_min": 7.89
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.296,
+        "mean_delivery_min": 27.58,
+        "mean_dynamic_response_min": 8.35
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.692,
+        "uniform_log_loss": 1.6367,
+        "count_mae": 0.7328
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 35,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 74.955,
+        "mean_delivery_min": 32.28,
+        "mean_dynamic_response_min": 17.34
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 81.144,
+        "mean_delivery_min": 25.72,
+        "mean_dynamic_response_min": 4.09
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 79.551,
+        "mean_delivery_min": 24.6,
+        "mean_dynamic_response_min": 4.33
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 3.1563,
+        "uniform_log_loss": 2.3038,
+        "count_mae": 0.6939
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 36,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 92.329,
+        "mean_delivery_min": 31.91,
+        "mean_dynamic_response_min": 11.12
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 94.743,
+        "mean_delivery_min": 29.02,
+        "mean_dynamic_response_min": 6.32
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 94.552,
+        "mean_delivery_min": 28.42,
+        "mean_dynamic_response_min": 6.26
+      },
+      "forecast": {
+        "top_zone_hit_rate": 62.5,
+        "mean_log_loss": 1.315,
+        "uniform_log_loss": 1.4375,
+        "count_mae": 0.5889
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 37,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.795,
+        "mean_delivery_min": 29.56,
+        "mean_dynamic_response_min": 16.67
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 88.038,
+        "mean_delivery_min": 26.94,
+        "mean_dynamic_response_min": 2.9
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 87.443,
+        "mean_delivery_min": 25.84,
+        "mean_dynamic_response_min": 4.39
+      },
+      "forecast": {
+        "top_zone_hit_rate": 0.0,
+        "mean_log_loss": 2.025,
+        "uniform_log_loss": 2.1103,
+        "count_mae": 0.4583
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 38,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.179,
+        "mean_delivery_min": 36.49,
+        "mean_dynamic_response_min": 23.2
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 88.941,
+        "mean_delivery_min": 28.22,
+        "mean_dynamic_response_min": 12.6
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 90.81,
+        "mean_delivery_min": 28.42,
+        "mean_dynamic_response_min": 8.91
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.6916,
+        "uniform_log_loss": 1.5743,
+        "count_mae": 0.4183
+      }
+    },
+    {
+      "profile": "uniform",
+      "seed": 39,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 80.253,
+        "mean_delivery_min": 35.99,
+        "mean_dynamic_response_min": 15.78
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.772,
+        "mean_delivery_min": 28.16,
+        "mean_dynamic_response_min": 10.51
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.771,
+        "mean_delivery_min": 27.89,
+        "mean_dynamic_response_min": 9.83
+      },
+      "forecast": {
+        "top_zone_hit_rate": 25.0,
+        "mean_log_loss": 2.0527,
+        "uniform_log_loss": 1.9885,
+        "count_mae": 0.4556
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 20,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 87.614,
+        "mean_delivery_min": 34.77,
+        "mean_dynamic_response_min": 28.65
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 92.693,
+        "mean_delivery_min": 28.44,
+        "mean_dynamic_response_min": 11.14
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 91.083,
+        "mean_delivery_min": 27.99,
+        "mean_dynamic_response_min": 11.55
+      },
+      "forecast": {
+        "top_zone_hit_rate": 62.5,
+        "mean_log_loss": 1.2983,
+        "uniform_log_loss": 1.7447,
+        "count_mae": 0.6394
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 21,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.147,
+        "mean_delivery_min": 33.97,
+        "mean_dynamic_response_min": 25.41
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 87.16,
+        "mean_delivery_min": 28.6,
+        "mean_dynamic_response_min": 10.17
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.874,
+        "mean_delivery_min": 28.16,
+        "mean_dynamic_response_min": 12.99
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 2.1697,
+        "uniform_log_loss": 2.2188,
+        "count_mae": 0.65
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 22,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 78.756,
+        "mean_delivery_min": 35.86,
+        "mean_dynamic_response_min": 31.09
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.078,
+        "mean_delivery_min": 27.56,
+        "mean_dynamic_response_min": 5.76
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.475,
+        "mean_delivery_min": 27.34,
+        "mean_dynamic_response_min": 14.86
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.4008,
+        "uniform_log_loss": 1.7476,
+        "count_mae": 0.4825
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 23,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 67.775,
+        "mean_delivery_min": 28.96,
+        "mean_dynamic_response_min": 9.12
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 72.224,
+        "mean_delivery_min": 24.01,
+        "mean_dynamic_response_min": 2.34
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 72.574,
+        "mean_delivery_min": 24.15,
+        "mean_dynamic_response_min": 1.83
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.5443,
+        "uniform_log_loss": 1.6907,
+        "count_mae": 0.4156
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 24,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 79.718,
+        "mean_delivery_min": 35.91,
+        "mean_dynamic_response_min": 20.36
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.83,
+        "mean_delivery_min": 27.1,
+        "mean_dynamic_response_min": 2.46
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.484,
+        "mean_delivery_min": 26.91,
+        "mean_dynamic_response_min": 4.8
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 1.2742,
+        "uniform_log_loss": 1.6903,
+        "count_mae": 0.3622
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 25,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 77.935,
+        "mean_delivery_min": 35.25,
+        "mean_dynamic_response_min": 22.59
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.246,
+        "mean_delivery_min": 26.71,
+        "mean_dynamic_response_min": 6.24
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.482,
+        "mean_delivery_min": 26.68,
+        "mean_dynamic_response_min": 6.5
+      },
+      "forecast": {
+        "top_zone_hit_rate": 25.0,
+        "mean_log_loss": 2.0663,
+        "uniform_log_loss": 2.0318,
+        "count_mae": 0.5105
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 26,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 79.616,
+        "mean_delivery_min": 29.2,
+        "mean_dynamic_response_min": 8.27
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.0,
+        "mean_delivery_min": 25.27,
+        "mean_dynamic_response_min": 6.42
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.404,
+        "mean_delivery_min": 25.28,
+        "mean_dynamic_response_min": 6.44
+      },
+      "forecast": {
+        "top_zone_hit_rate": 12.5,
+        "mean_log_loss": 1.6598,
+        "uniform_log_loss": 1.9669,
+        "count_mae": 0.2995
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 27,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 71.442,
+        "mean_delivery_min": 32.27,
+        "mean_dynamic_response_min": 16.39
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 76.491,
+        "mean_delivery_min": 25.76,
+        "mean_dynamic_response_min": 6.23
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 76.77,
+        "mean_delivery_min": 25.59,
+        "mean_dynamic_response_min": 4.52
+      },
+      "forecast": {
+        "top_zone_hit_rate": 25.0,
+        "mean_log_loss": 1.9544,
+        "uniform_log_loss": 2.0425,
+        "count_mae": 0.2456
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 28,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 78.064,
+        "mean_delivery_min": 31.65,
+        "mean_dynamic_response_min": 18.61
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 81.889,
+        "mean_delivery_min": 27.8,
+        "mean_dynamic_response_min": 8.6
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 80.639,
+        "mean_delivery_min": 27.83,
+        "mean_dynamic_response_min": 11.25
+      },
+      "forecast": {
+        "top_zone_hit_rate": 62.5,
+        "mean_log_loss": 1.1748,
+        "uniform_log_loss": 1.5068,
+        "count_mae": 0.4064
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 29,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 74.368,
+        "mean_delivery_min": 31.69,
+        "mean_dynamic_response_min": 8.93
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 78.223,
+        "mean_delivery_min": 24.27,
+        "mean_dynamic_response_min": 1.75
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 78.665,
+        "mean_delivery_min": 24.1,
+        "mean_dynamic_response_min": 1.34
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 1.6436,
+        "uniform_log_loss": 1.6466,
+        "count_mae": 0.6233
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 30,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 76.073,
+        "mean_delivery_min": 34.4,
+        "mean_dynamic_response_min": 31.82
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 81.661,
+        "mean_delivery_min": 26.4,
+        "mean_dynamic_response_min": 6.87
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 81.958,
+        "mean_delivery_min": 26.12,
+        "mean_dynamic_response_min": 6.41
+      },
+      "forecast": {
+        "top_zone_hit_rate": 25.0,
+        "mean_log_loss": 1.8735,
+        "uniform_log_loss": 2.1134,
+        "count_mae": 0.4019
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 31,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.084,
+        "mean_delivery_min": 37.92,
+        "mean_dynamic_response_min": 33.53
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.854,
+        "mean_delivery_min": 30.36,
+        "mean_dynamic_response_min": 13.01
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.663,
+        "mean_delivery_min": 29.79,
+        "mean_dynamic_response_min": 19.51
+      },
+      "forecast": {
+        "top_zone_hit_rate": 25.0,
+        "mean_log_loss": 1.7652,
+        "uniform_log_loss": 2.0862,
+        "count_mae": 0.7753
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 32,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 88.725,
+        "mean_delivery_min": 32.54,
+        "mean_dynamic_response_min": 18.64
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 91.994,
+        "mean_delivery_min": 30.5,
+        "mean_dynamic_response_min": 9.67
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 92.513,
+        "mean_delivery_min": 29.95,
+        "mean_dynamic_response_min": 12.37
+      },
+      "forecast": {
+        "top_zone_hit_rate": 75.0,
+        "mean_log_loss": 1.1491,
+        "uniform_log_loss": 1.6037,
+        "count_mae": 0.7867
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 33,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.284,
+        "mean_delivery_min": 29.74,
+        "mean_dynamic_response_min": 16.01
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 85.275,
+        "mean_delivery_min": 26.63,
+        "mean_dynamic_response_min": 2.91
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 85.679,
+        "mean_delivery_min": 25.33,
+        "mean_dynamic_response_min": 3.04
+      },
+      "forecast": {
+        "top_zone_hit_rate": 75.0,
+        "mean_log_loss": 1.0932,
+        "uniform_log_loss": 1.4494,
+        "count_mae": 0.6264
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 34,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 79.924,
+        "mean_delivery_min": 43.81,
+        "mean_dynamic_response_min": 53.27
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.258,
+        "mean_delivery_min": 26.62,
+        "mean_dynamic_response_min": 7.6
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 84.272,
+        "mean_delivery_min": 26.35,
+        "mean_dynamic_response_min": 9.4
+      },
+      "forecast": {
+        "top_zone_hit_rate": 62.5,
+        "mean_log_loss": 1.4366,
+        "uniform_log_loss": 1.7468,
+        "count_mae": 0.4967
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 35,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 85.107,
+        "mean_delivery_min": 39.91,
+        "mean_dynamic_response_min": 41.96
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 89.21,
+        "mean_delivery_min": 28.92,
+        "mean_dynamic_response_min": 10.73
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 89.687,
+        "mean_delivery_min": 28.19,
+        "mean_dynamic_response_min": 10.93
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 1.4717,
+        "uniform_log_loss": 1.8396,
+        "count_mae": 0.6272
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 36,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 81.053,
+        "mean_delivery_min": 31.61,
+        "mean_dynamic_response_min": 16.79
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 85.194,
+        "mean_delivery_min": 26.33,
+        "mean_dynamic_response_min": 5.88
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 83.07,
+        "mean_delivery_min": 26.27,
+        "mean_dynamic_response_min": 8.49
+      },
+      "forecast": {
+        "top_zone_hit_rate": 37.5,
+        "mean_log_loss": 1.6892,
+        "uniform_log_loss": 1.5493,
+        "count_mae": 0.5681
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 37,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 70.628,
+        "mean_delivery_min": 30.41,
+        "mean_dynamic_response_min": 7.4
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 75.887,
+        "mean_delivery_min": 23.94,
+        "mean_dynamic_response_min": 0.99
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 75.681,
+        "mean_delivery_min": 23.54,
+        "mean_dynamic_response_min": 3.26
+      },
+      "forecast": {
+        "top_zone_hit_rate": 12.5,
+        "mean_log_loss": 2.5263,
+        "uniform_log_loss": 2.4422,
+        "count_mae": 0.5939
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 38,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 77.594,
+        "mean_delivery_min": 33.28,
+        "mean_dynamic_response_min": 19.75
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.358,
+        "mean_delivery_min": 27.01,
+        "mean_dynamic_response_min": 9.37
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 82.845,
+        "mean_delivery_min": 27.12,
+        "mean_dynamic_response_min": 9.37
+      },
+      "forecast": {
+        "top_zone_hit_rate": 75.0,
+        "mean_log_loss": 1.11,
+        "uniform_log_loss": 1.4948,
+        "count_mae": 0.4558
+      }
+    },
+    {
+      "profile": "hotspots",
+      "seed": 39,
+      "reactive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 86.543,
+        "mean_delivery_min": 41.33,
+        "mean_dynamic_response_min": 36.03
+      },
+      "predictive": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 89.154,
+        "mean_delivery_min": 30.32,
+        "mean_dynamic_response_min": 17.65
+      },
+      "without_forecast": {
+        "total_orders": 26,
+        "delivered": 26,
+        "pending": 0,
+        "on_time_rate": 100.0,
+        "total_distance_km": 90.354,
+        "mean_delivery_min": 29.73,
+        "mean_dynamic_response_min": 16.86
+      },
+      "forecast": {
+        "top_zone_hit_rate": 50.0,
+        "mean_log_loss": 1.3483,
+        "uniform_log_loss": 1.6903,
+        "count_mae": 0.5825
+      }
+    }
+  ],
+  "elapsed_seconds": 8.148
+}

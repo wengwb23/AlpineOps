@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#183b32"><title>山行 Alpine Ops · 车队运行平台</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="realmaps.css">
+  <link rel="stylesheet" href="operations.css">
+  <link rel="stylesheet" href="map-clarity.css">
+  <link rel="stylesheet" href="simple-flow.css">
+  <link rel="stylesheet" href="playback-stage.css">
+  <link rel="stylesheet" href="dynamic-ui.css">
+  <link rel="stylesheet" href="mission-brief.css">
+  <link rel="stylesheet" href="lean-workflow.css">
+  <link rel="stylesheet" href="event-playback.css">
+  <link rel="stylesheet" href="location-picker.css">
+  <link rel="stylesheet" href="value-showcase.css">
+  <link rel="stylesheet" href="vehicle-labels.css">
+  <link rel="stylesheet" href="forecast-ui.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="connection-status" class="connection-status" role="status" aria-live="polite" hidden>实时更新已暂停，当前显示上次成功获取的数据。<button class="btn small" data-action="retry-connection">重新连接</button></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal"><div id="modal-content"></div></dialog>
+  <input id="file-import" type="file" accept=".json,.csv" hidden>
+  <input id="file-map" type="file" accept=".png,.jpg,.jpeg,.webp,.tif,.tiff,.geojson,.json,.csv" multiple hidden>
+  <input id="file-image" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+  <script src="app.js"></script>
+  <script src="snowline_ui.js"></script>
+  <script src="dispatch_visual.js"></script>
+  <script src="studio.js"></script>
+  <script src="realmaps.js"></script>
+  <script src="operations.js"></script>
+  <script src="map-clarity.js"></script>
+  <script src="simple-flow.js"></script>
+  <script src="playback-stage.js"></script>
+  <script src="dynamic-ui.js"></script>
+  <script src="mission-brief.js"></script>
+  <script src="lean-workflow.js"></script>
+  <script src="event-playback.js"></script>
+  <script src="location-picker.js"></script>
+  <script src="free-placement.js"></script>
+  <script src="value-showcase.js"></script>
+  <script src="forecast-ui.js"></script>
+  <script src="adp-ui.js"></script>
+  <script src="recent-ui.js"></script>
+</body>
+</html>

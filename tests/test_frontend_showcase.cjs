@@ -1,0 +1,33 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const root=path.join(__dirname,'../app/static'),seed=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));
+const els=new Map(),storage=new Map(),calls=[],listeners=new Map();
+function el(k){if(['#st-map','#geo-map','#op-svg','#st-route-layer'].includes(k))return null;if(!els.has(k))els.set(k,{innerHTML:'',textContent:'',dataset:{},open:false,hidden:false,contains(){return false;},setAttribute(){},addEventListener(){},close(){this.open=false;},showModal(){this.open=true;}});return els.get(k);}
+const ctx={console,performance,setTimeout,clearTimeout,setInterval:()=>0,clearInterval,structuredClone,window:{addEventListener(){},scrollTo(){}},document:{querySelector:el,querySelectorAll:()=>[],addEventListener(k,f){if(!listeners.has(k))listeners.set(k,[]);listeners.get(k).push(f);}},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},fetch:async(url,options)=>{calls.push([url,options]);return {ok:true,json:async()=>structuredClone(url.startsWith('realmaps/')?JSON.parse(fs.readFileSync(path.join(root,url),'utf8')):url==='/api/state'?seed:{ok:true,state:seed})};}};
+vm.createContext(ctx);
+for(const f of ['app.js','snowline_ui.js','dispatch_visual.js','studio.js','realmaps.js','operations.js','map-clarity.js','simple-flow.js','playback-stage.js','dynamic-ui.js','mission-brief.js','lean-workflow.js','event-playback.js','location-picker.js','free-placement.js','value-showcase.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
+const run=s=>vm.runInContext(s,ctx),html=()=>el('#app').innerHTML;
+(async()=>{
+ await new Promise(setImmediate);
+ assert(html().includes('需求变了，车队如何应对？'));
+ await run('handle("vx-demo")');
+ const request=calls.find(([url])=>url==='/api/geo/simulate');assert(request);const body=JSON.parse(request[1].body);
+ assert.equal(body.vehicle_count,6);assert.equal(body.tasks.length,18);assert.equal(body.dynamic.count,4);
+ assert(html().includes('调度方案对比'));assert(html().includes('新需求出现时暂停讲解'));
+ run('ST.minute=0;VX.last=0;ST.playing=true;stDraw();ST.minute=stPlan().dynamic_events[0].at_min+.1;stDraw()');
+ assert.equal(run('ST.playing'),false);assert.equal(run('ST.minute'),run('stPlan().dynamic_events[0].at_min'));
+ assert(el('#vx-decision').innerHTML.includes('可行位置'));assert(el('#vx-decision').innerHTML.includes('保持已出发任务'));
+ const minute=run('ST.minute');await run('handle("vx-mode:append")');
+ assert.equal(run('ST.minute'),minute);assert.equal(run('stPlan().strategy'),'append');assert(html().includes('固定队列追加'));
+ await run('handle("vx-mode:dynamic")');assert.equal(run('stPlan().strategy'),'dynamic');assert.equal(run('ST.minute'),minute);
+ await run('handle("vx-route")');assert(run('VX.before'));assert(el('#vx-decision').innerHTML.includes('事件发生前'));
+ await run('handle("st-play")');assert(!run('VX.before'));assert(run('ST.playing'));
+ await run('handle("vx-results")');assert(el('#modal').open);assert(el('#modal-content').innerHTML.includes('按时送达率'));assert(!el('#modal-content').innerHTML.includes('先比较送达数'));
+ await run('handle("vx-replay")');assert(!el('#modal').open);assert.equal(run('ST.minute'),0);
+ run('ST.minute=stEnd();ST.playing=false;stDraw()');assert.equal(el('#vx-final').hidden,false);
+ run('ST.minute=0;stDraw()');assert.equal(el('#vx-final').hidden,true);
+ run('ST.minute=stEnd()-.003');listeners.get('input').at(-1)({target:{id:'st-seek'}});assert.equal(run('ST.minute'),run('stEnd()'));assert.equal(run('stCount()'),22);assert.equal(el('#vx-final').hidden,false);
+ run('VX.pauseEvents=false;VX.last=0;ST.playing=true;ST.minute=stPlan().dynamic_events[0].at_min+.1;stDraw()');assert(run('ST.playing'));
+ let exported,clicked=false;ctx.Blob=Blob;ctx.URL={createObjectURL(blob){exported=blob;return 'blob:test';},revokeObjectURL(){}};ctx.document.createElement=()=>({click(){clicked=true;}});
+ await run('handle("vx-export")');assert(clicked);const report=JSON.parse(await exported.text());assert.equal(report.orders.length,22);assert.equal(report.events.length,4);assert.equal(report.comparison.baseline.total_orders,report.comparison.optimized.total_orders);
+ console.log('Showcase: demo, fair comparison switch, event pause, reasoning, before/after, report and replay passed.');
+})().catch(e=>{console.error(e);process.exitCode=1;});

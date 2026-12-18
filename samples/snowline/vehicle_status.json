@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "vehicles": [
+    {
+      "vehicle_id": "V1",
+      "current_node": "DEPOT",
+      "status": "AVAILABLE",
+      "request": null,
+      "perception_events": []
+    },
+    {
+      "vehicle_id": "V2",
+      "current_node": "DEPOT",
+      "status": "AVAILABLE",
+      "request": null,
+      "perception_events": []
+    },
+    {
+      "vehicle_id": "V3",
+      "current_node": "DEPOT",
+      "status": "AVAILABLE",
+      "request": null,
+      "perception_events": []
+    }
+  ]
+}
