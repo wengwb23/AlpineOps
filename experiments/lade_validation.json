@@ -1,0 +1,530 @@
+{
+  "cities": {
+    "jl": [
+      53,
+      440,
+      241.15045865977896,
+      227.43418743544012
+    ],
+    "yt": [
+      75,
+      753,
+      559.1902081666086,
+      545.0169100126823
+    ],
+    "cq": [
+      97,
+      1376,
+      732.520884499434,
+      692.3619615024253
+    ],
+    "hz": [
+      75,
+      745,
+      381.512841003395,
+      376.12134518679625
+    ],
+    "sh": [
+      79,
+      853,
+      262.4518870927648,
+      257.608291942478
+    ]
+  },
+  "overall": [
+    379,
+    4167,
+    2176.82627942198,
+    2098.542696079823
+  ],
+  "delivered": [
+    526,
+    528
+  ],
+  "arrival_minutes": [
+    132.94743465424847,
+    120.67496680178698
+  ],
+  "dynamic_days": [
+    {
+      "orders": 16,
+      "common": 14,
+      "append": {
+        "delivered": 16,
+        "arrival_total_min": 1233.1203796639547
+      },
+      "response": {
+        "delivered": 16,
+        "arrival_total_min": 956.7599001388091
+      },
+      "adp": {
+        "delivered": 16,
+        "arrival_total_min": 956.7599001388091
+      }
+    },
+    {
+      "orders": 36,
+      "common": 13,
+      "append": {
+        "delivered": 25,
+        "arrival_total_min": 5703.47344606654
+      },
+      "response": {
+        "delivered": 25,
+        "arrival_total_min": 5243.856384364479
+      },
+      "adp": {
+        "delivered": 25,
+        "arrival_total_min": 5243.856384364479
+      }
+    },
+    {
+      "orders": 26,
+      "common": 22,
+      "append": {
+        "delivered": 26,
+        "arrival_total_min": 3604.772097524211
+      },
+      "response": {
+        "delivered": 26,
+        "arrival_total_min": 3243.8417802220556
+      },
+      "adp": {
+        "delivered": 26,
+        "arrival_total_min": 3243.8417802220556
+      }
+    },
+    {
+      "orders": 14,
+      "common": 13,
+      "append": {
+        "delivered": 14,
+        "arrival_total_min": 780.8342935478054
+      },
+      "response": {
+        "delivered": 14,
+        "arrival_total_min": 619.9834675572465
+      },
+      "adp": {
+        "delivered": 14,
+        "arrival_total_min": 619.9834675572465
+      }
+    },
+    {
+      "orders": 16,
+      "common": 15,
+      "append": {
+        "delivered": 16,
+        "arrival_total_min": 1321.5361009458875
+      },
+      "response": {
+        "delivered": 16,
+        "arrival_total_min": 977.9793267800956
+      },
+      "adp": {
+        "delivered": 16,
+        "arrival_total_min": 977.9793267800956
+      }
+    },
+    {
+      "orders": 6,
+      "common": 5,
+      "append": {
+        "delivered": 6,
+        "arrival_total_min": 143.20274039119522
+      },
+      "response": {
+        "delivered": 6,
+        "arrival_total_min": 137.5452860024941
+      },
+      "adp": {
+        "delivered": 6,
+        "arrival_total_min": 137.5452860024941
+      }
+    },
+    {
+      "orders": 19,
+      "common": 17,
+      "append": {
+        "delivered": 18,
+        "arrival_total_min": 4127.653770861684
+      },
+      "response": {
+        "delivered": 19,
+        "arrival_total_min": 3915.2905602943356
+      },
+      "adp": {
+        "delivered": 19,
+        "arrival_total_min": 3915.2905602943356
+      }
+    },
+    {
+      "orders": 39,
+      "common": 7,
+      "append": {
+        "delivered": 8,
+        "arrival_total_min": 2219.512751031168
+      },
+      "response": {
+        "delivered": 8,
+        "arrival_total_min": 2197.223663080832
+      },
+      "adp": {
+        "delivered": 8,
+        "arrival_total_min": 2197.223663080832
+      }
+    },
+    {
+      "orders": 13,
+      "common": 9,
+      "append": {
+        "delivered": 13,
+        "arrival_total_min": 351.66024297995625
+      },
+      "response": {
+        "delivered": 13,
+        "arrival_total_min": 283.7120664146008
+      },
+      "adp": {
+        "delivered": 13,
+        "arrival_total_min": 283.7120664146008
+      }
+    },
+    {
+      "orders": 27,
+      "common": 8,
+      "append": {
+        "delivered": 11,
+        "arrival_total_min": 3035.7049174328076
+      },
+      "response": {
+        "delivered": 11,
+        "arrival_total_min": 2769.7301429670624
+      },
+      "adp": {
+        "delivered": 11,
+        "arrival_total_min": 2769.7301429670624
+      }
+    },
+    {
+      "orders": 20,
+      "common": 4,
+      "append": {
+        "delivered": 8,
+        "arrival_total_min": 1970.9150262247692
+      },
+      "response": {
+        "delivered": 9,
+        "arrival_total_min": 1096.0263245954156
+      },
+      "adp": {
+        "delivered": 9,
+        "arrival_total_min": 1096.0263245954156
+      }
+    },
+    {
+      "orders": 8,
+      "common": 7,
+      "append": {
+        "delivered": 8,
+        "arrival_total_min": 964.6020334052407
+      },
+      "response": {
+        "delivered": 8,
+        "arrival_total_min": 897.3413879645434
+      },
+      "adp": {
+        "delivered": 8,
+        "arrival_total_min": 897.3413879645434
+      }
+    },
+    {
+      "orders": 28,
+      "common": 26,
+      "append": {
+        "delivered": 28,
+        "arrival_total_min": 4117.190341252371
+      },
+      "response": {
+        "delivered": 28,
+        "arrival_total_min": 3723.7324441556702
+      },
+      "adp": {
+        "delivered": 28,
+        "arrival_total_min": 3723.7324441556702
+      }
+    },
+    {
+      "orders": 9,
+      "common": 8,
+      "append": {
+        "delivered": 9,
+        "arrival_total_min": 931.8389486843536
+      },
+      "response": {
+        "delivered": 9,
+        "arrival_total_min": 904.155626565923
+      },
+      "adp": {
+        "delivered": 9,
+        "arrival_total_min": 904.155626565923
+      }
+    },
+    {
+      "orders": 20,
+      "common": 18,
+      "append": {
+        "delivered": 20,
+        "arrival_total_min": 3378.089395037334
+      },
+      "response": {
+        "delivered": 20,
+        "arrival_total_min": 2879.021607540354
+      },
+      "adp": {
+        "delivered": 20,
+        "arrival_total_min": 2879.021607540354
+      }
+    },
+    {
+      "orders": 15,
+      "common": 11,
+      "append": {
+        "delivered": 15,
+        "arrival_total_min": 1430.5500705567424
+      },
+      "response": {
+        "delivered": 15,
+        "arrival_total_min": 1422.8693513402716
+      },
+      "adp": {
+        "delivered": 15,
+        "arrival_total_min": 1422.8693513402716
+      }
+    },
+    {
+      "orders": 20,
+      "common": 19,
+      "append": {
+        "delivered": 20,
+        "arrival_total_min": 2534.662791875189
+      },
+      "response": {
+        "delivered": 20,
+        "arrival_total_min": 2466.4445859628004
+      },
+      "adp": {
+        "delivered": 20,
+        "arrival_total_min": 2466.4445859628004
+      }
+    },
+    {
+      "orders": 35,
+      "common": 34,
+      "append": {
+        "delivered": 35,
+        "arrival_total_min": 4950.418725786315
+      },
+      "response": {
+        "delivered": 35,
+        "arrival_total_min": 4401.048804614366
+      },
+      "adp": {
+        "delivered": 35,
+        "arrival_total_min": 4401.048804614366
+      }
+    },
+    {
+      "orders": 20,
+      "common": 12,
+      "append": {
+        "delivered": 13,
+        "arrival_total_min": 3988.1527093792934
+      },
+      "response": {
+        "delivered": 13,
+        "arrival_total_min": 3766.323440582531
+      },
+      "adp": {
+        "delivered": 13,
+        "arrival_total_min": 3766.323440582531
+      }
+    },
+    {
+      "orders": 9,
+      "common": 8,
+      "append": {
+        "delivered": 9,
+        "arrival_total_min": 71.14536695208983
+      },
+      "response": {
+        "delivered": 9,
+        "arrival_total_min": 71.14536695208983
+      },
+      "adp": {
+        "delivered": 9,
+        "arrival_total_min": 71.14536695208983
+      }
+    },
+    {
+      "orders": 17,
+      "common": 15,
+      "append": {
+        "delivered": 17,
+        "arrival_total_min": 2697.676725469215
+      },
+      "response": {
+        "delivered": 17,
+        "arrival_total_min": 2344.1499418827943
+      },
+      "adp": {
+        "delivered": 17,
+        "arrival_total_min": 2344.1499418827943
+      }
+    },
+    {
+      "orders": 28,
+      "common": 19,
+      "append": {
+        "delivered": 21,
+        "arrival_total_min": 6290.309653581614
+      },
+      "response": {
+        "delivered": 21,
+        "arrival_total_min": 6098.877213644724
+      },
+      "adp": {
+        "delivered": 21,
+        "arrival_total_min": 6098.877213644724
+      }
+    },
+    {
+      "orders": 27,
+      "common": 24,
+      "append": {
+        "delivered": 27,
+        "arrival_total_min": 184.17289915305292
+      },
+      "response": {
+        "delivered": 27,
+        "arrival_total_min": 149.87228318510114
+      },
+      "adp": {
+        "delivered": 27,
+        "arrival_total_min": 149.87228318510114
+      }
+    },
+    {
+      "orders": 10,
+      "common": 9,
+      "append": {
+        "delivered": 10,
+        "arrival_total_min": 66.25209327903076
+      },
+      "response": {
+        "delivered": 10,
+        "arrival_total_min": 66.25209327903076
+      },
+      "adp": {
+        "delivered": 10,
+        "arrival_total_min": 66.25209327903076
+      }
+    },
+    {
+      "orders": 37,
+      "common": 34,
+      "append": {
+        "delivered": 37,
+        "arrival_total_min": 1292.0391150046412
+      },
+      "response": {
+        "delivered": 37,
+        "arrival_total_min": 1224.6661280984679
+      },
+      "adp": {
+        "delivered": 37,
+        "arrival_total_min": 1224.6661280984679
+      }
+    },
+    {
+      "orders": 40,
+      "common": 39,
+      "append": {
+        "delivered": 40,
+        "arrival_total_min": 1367.345675906701
+      },
+      "response": {
+        "delivered": 40,
+        "arrival_total_min": 1335.3054154167437
+      },
+      "adp": {
+        "delivered": 40,
+        "arrival_total_min": 1335.3054154167437
+      }
+    },
+    {
+      "orders": 22,
+      "common": 20,
+      "append": {
+        "delivered": 22,
+        "arrival_total_min": 324.9277725245241
+      },
+      "response": {
+        "delivered": 22,
+        "arrival_total_min": 258.6516654620689
+      },
+      "adp": {
+        "delivered": 22,
+        "arrival_total_min": 258.6516654620689
+      }
+    },
+    {
+      "orders": 21,
+      "common": 20,
+      "append": {
+        "delivered": 21,
+        "arrival_total_min": 1879.0974742358335
+      },
+      "response": {
+        "delivered": 21,
+        "arrival_total_min": 1856.2462350270696
+      },
+      "adp": {
+        "delivered": 21,
+        "arrival_total_min": 1856.2462350270696
+      }
+    },
+    {
+      "orders": 6,
+      "common": 5,
+      "append": {
+        "delivered": 6,
+        "arrival_total_min": 130.77639553774543
+      },
+      "response": {
+        "delivered": 6,
+        "arrival_total_min": 129.2547574174116
+      },
+      "adp": {
+        "delivered": 6,
+        "arrival_total_min": 129.2547574174116
+      }
+    },
+    {
+      "orders": 7,
+      "common": 6,
+      "append": {
+        "delivered": 7,
+        "arrival_total_min": 197.13342131727381
+      },
+      "response": {
+        "delivered": 7,
+        "arrival_total_min": 193.85244411441022
+      },
+      "adp": {
+        "delivered": 7,
+        "arrival_total_min": 193.85244411441022
+      }
+    }
+  ]
+}
